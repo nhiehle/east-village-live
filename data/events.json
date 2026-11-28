@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-27T19:31:07.700Z",
+  "fetchedAt": "2026-11-28T18:16:55.844Z",
   "adapterStatus": [
     {
       "venueId": "lucindas",
@@ -8,10 +8,10 @@
       "message": "No events found on venue page"
     },
     {
-      "venueId": "unknown",
-      "ok": false,
-      "count": 0,
-      "message": "The operation was aborted due to timeout"
+      "venueId": "nublu",
+      "ok": true,
+      "count": 12,
+      "message": "Loaded from venue page"
     },
     {
       "venueId": "nightclub101",
@@ -38,10 +38,28 @@
       "message": "The operation was aborted due to timeout"
     },
     {
-      "venueId": "unknown",
+      "venueId": "drom",
       "ok": false,
       "count": 0,
-      "message": "The operation was aborted due to timeout"
+      "message": "No events found on venue page"
+    },
+    {
+      "venueId": "clubcumming",
+      "ok": true,
+      "count": 39,
+      "message": "Loaded from venue page"
+    },
+    {
+      "venueId": "bowerypalace",
+      "ok": true,
+      "count": 12,
+      "message": "Loaded from venue page"
+    },
+    {
+      "venueId": "transpecos",
+      "ok": true,
+      "count": 11,
+      "message": "Loaded from venue page"
     },
     {
       "venueId": "unknown",
@@ -50,28 +68,10 @@
       "message": "The operation was aborted due to timeout"
     },
     {
-      "venueId": "unknown",
+      "venueId": "tveye",
       "ok": false,
       "count": 0,
-      "message": "The operation was aborted due to timeout"
-    },
-    {
-      "venueId": "unknown",
-      "ok": false,
-      "count": 0,
-      "message": "The operation was aborted due to timeout"
-    },
-    {
-      "venueId": "unknown",
-      "ok": false,
-      "count": 0,
-      "message": "The operation was aborted due to timeout"
-    },
-    {
-      "venueId": "unknown",
-      "ok": false,
-      "count": 0,
-      "message": "The operation was aborted due to timeout"
+      "message": "tveye returned 403"
     },
     {
       "venueId": "unknown",
@@ -81,6 +81,746 @@
     }
   ],
   "events": [
+    {
+      "id": "nublu-2026-11-28-annual-friends-giving-at-nublu-with-the-basil-and-andre-cleghorn-midnigh-19:00",
+      "title": "Annual Friends Giving at Nublu with The Basil and Andre Cleghorn Midnight & 2am Ilhan Ersahin, Yusuke Yamamoto, Gintas Janusonis",
+      "startsAt": "2026-11-29T00:00:00.000Z",
+      "note": "Nublu 151",
+      "price": "Ticketed",
+      "sourceUrl": "https://shotgun.live/events/annual-friends-giving-at-nublu",
+      "venueId": "nublu",
+      "dataSource": "live"
+    },
+    {
+      "id": "nublu-2026-11-29-ini-19:00",
+      "title": "InI",
+      "startsAt": "2026-11-30T00:00:00.000Z",
+      "note": "Nublu 151",
+      "price": "Ticketed",
+      "sourceUrl": "https://shotgun.live/events/in-i",
+      "venueId": "nublu",
+      "dataSource": "live"
+    },
+    {
+      "id": "nublu-2026-11-29-12-30am-ilhan-ersahin-yusuke-yamamoto-gintas-janusonis-23:00",
+      "title": "& 12:30am Ilhan Ersahin, Yusuke Yamamoto, Gintas Janusonis",
+      "startsAt": "2026-11-30T04:00:00.000Z",
+      "note": "Nublu 151",
+      "price": "Ticketed",
+      "sourceUrl": "https://shotgun.live/events/ilhan-ersahin-yusuke-yamamoto-gintas-janusonis-12",
+      "venueId": "nublu",
+      "dataSource": "live"
+    },
+    {
+      "id": "nublu-2026-11-30-nico-jin-electric-pau-jorba-19:00",
+      "title": "Nico Jin Electric & Pau Jorba",
+      "startsAt": "2026-12-01T00:00:00.000Z",
+      "note": "Nublu 151",
+      "price": "Ticketed",
+      "sourceUrl": "https://shotgun.live/events/nico-jin-electric-kiw-trio",
+      "venueId": "nublu",
+      "dataSource": "live"
+    },
+    {
+      "id": "nublu-2026-11-30-midnight-producer-mondays-with-ray-angry-the-council-of-goldfinger-spinn-22:00",
+      "title": "& Midnight- Producer Mondays with Ray Angry & The Council of Goldfinger Spinning Frei Speech and Co.",
+      "startsAt": "2026-12-01T03:00:00.000Z",
+      "note": "Nublu 151",
+      "price": "Ticketed",
+      "sourceUrl": "https://shotgun.live/events/producer-mondays-19",
+      "venueId": "nublu",
+      "dataSource": "live"
+    },
+    {
+      "id": "nublu-2026-12-01-evenson-live-in-nyc-19:00",
+      "title": "EVENSON LIVE IN NYC",
+      "startsAt": "2026-12-02T00:00:00.000Z",
+      "note": "Nublu 151",
+      "price": "Ticketed",
+      "sourceUrl": "https://shotgun.live/events/evenson-live-in-nyc",
+      "venueId": "nublu",
+      "dataSource": "live"
+    },
+    {
+      "id": "nublu-2026-12-02-anthony-ramos-noches-de-familia-19:00",
+      "title": "Anthony Ramos Noches de Familia",
+      "startsAt": "2026-12-03T00:00:00.000Z",
+      "note": "Nublu 151",
+      "price": "Ticketed",
+      "sourceUrl": "https://shotgun.live/events/noches-de-familia-2",
+      "venueId": "nublu",
+      "dataSource": "live"
+    },
+    {
+      "id": "nublu-2026-12-02-latin-wednesdays-live-band-and-great-latin-dj-s-22:00",
+      "title": "Latin Wednesdays -Live band and Great Latin Dj’s",
+      "startsAt": "2026-12-03T03:00:00.000Z",
+      "note": "Nublu 151",
+      "price": "Ticketed",
+      "sourceUrl": "https://shotgun.live/events/latin-wednesdays-10",
+      "venueId": "nublu",
+      "dataSource": "live"
+    },
+    {
+      "id": "nublu-2026-12-03-jerry-jeff-at-nublu-19:00",
+      "title": "Jerry / Jeff at Nublu",
+      "startsAt": "2026-12-04T00:00:00.000Z",
+      "note": "Nublu 151",
+      "price": "Ticketed",
+      "sourceUrl": "https://shotgun.live/events/jerry-jeff-at-nublu",
+      "venueId": "nublu",
+      "dataSource": "live"
+    },
+    {
+      "id": "nublu-2026-12-03-voodoo-baby-aliens-ciara-moser-22:00",
+      "title": "Voodoo Baby Aliens & Ciara Moser",
+      "startsAt": "2026-12-04T03:00:00.000Z",
+      "note": "Nublu 151",
+      "price": "Ticketed",
+      "sourceUrl": "https://shotgun.live/events/voodoo-baby-aliens-ciara-moser",
+      "venueId": "nublu",
+      "dataSource": "live"
+    },
+    {
+      "id": "nublu-2026-12-04-that-good-terrace-festival-19:00",
+      "title": "THAT GOOD TERRACE FESTIVAL",
+      "startsAt": "2026-12-05T00:00:00.000Z",
+      "note": "Nublu 151",
+      "price": "Ticketed",
+      "sourceUrl": "https://tgs.itm.studio/m/that-good-terrace-festival",
+      "venueId": "nublu",
+      "dataSource": "live"
+    },
+    {
+      "id": "nublu-2026-12-04-private-event-22:30",
+      "title": "Private Event",
+      "startsAt": "2026-12-05T03:30:00.000Z",
+      "note": "Nublu 151",
+      "price": "Ticketed",
+      "sourceUrl": "https://www.nublu.net/",
+      "venueId": "nublu",
+      "dataSource": "live"
+    },
+    {
+      "id": "clubcumming-2026-11-28-romy-michele-s-afternoon-tea-dance",
+      "title": "Romy & Michele's Afternoon Tea Dance",
+      "startsAt": "2026-11-28T21:00:00.000Z",
+      "note": "A Romy & Michele themed afternoon dance party with Bright Light Bright Light. A new theme every week. 4pm. No cover.",
+      "price": "No cover",
+      "sourceUrl": "https://clubcummingnyc.com/schedule/jrreag789czd5wg-8my6p-x9k8a-hbw6j-2t8eh-ndbt6-xw4p8-8xffs-jyst5-npcbt-rnx6a-63t94-mnm68-s6tp9-xrj4x-5a8gc-ns9b5-4f2em-24fkn-937bk-t2xkx-lphbf-d32lx-lwng5-kbjt7-b98rd-e2hpn-lhpaj-5jy23-7t7m3-b9eh2",
+      "venueId": "clubcumming",
+      "dataSource": "live"
+    },
+    {
+      "id": "clubcumming-2026-11-29-the-curfew-show-with-tim-young",
+      "title": "The Curfew Show with Tim Young",
+      "startsAt": "2026-11-29T01:30:00.000Z",
+      "note": "Daddy’s Home. Tim Young is back at Club Cumming with monthly episodes of the Curfew Show. Sing, dance, laugh, cry, anything goes! 8:30pm - No Cover!",
+      "price": "No cover",
+      "sourceUrl": "https://clubcummingnyc.com/schedule/2026/5/23/the-curfew-show-with-tim-young-72hwm-js83t-sxl2b-f35rw",
+      "venueId": "clubcumming",
+      "dataSource": "live"
+    },
+    {
+      "id": "clubcumming-2026-11-29-the-canadian-thanksgiving-comedy-show",
+      "title": "The Canadian Thanksgiving Comedy Show",
+      "startsAt": "2026-11-29T23:30:00.000Z",
+      "note": "All good exports from the North come tariffed, and this show is now exception. Join Northern Stars Jacqueline Frances (The Beaver Show, Hustlers) and Sam Sferrazza (Just For Laughs",
+      "price": "$15 GA",
+      "sourceUrl": "https://clubcummingnyc.com/schedule/2026/11/29/the-canadian-thanksgiving-comedy-show",
+      "venueId": "clubcumming",
+      "dataSource": "live"
+    },
+    {
+      "id": "clubcumming-2026-11-30-tran-magazine-presents-sunday-service",
+      "title": "Tran Magazine Presents... Sunday Service",
+      "startsAt": "2026-11-30T02:00:00.000Z",
+      "note": "💥11.29 9PM @TRANMAGAZINENYC SUNDAY SERVICE 🪽MUTUAL-AID FUNDRAISER for Akasha @44akasha44 💿 DJ @feoniixx | PERFORMANCES BY @jam.eden.nyc 🚪DOOR GODDESS @mashaguhlow 🪩SUNDAY SERV",
+      "price": "$5",
+      "sourceUrl": "https://clubcummingnyc.com/schedule/2026/11/29/tran-magazine-presents-sunday-service",
+      "venueId": "clubcumming",
+      "dataSource": "live"
+    },
+    {
+      "id": "clubcumming-2026-12-01-drag-king-bingo-with-cunning-stunt",
+      "title": "Drag King Bingo with Cunning Stunt",
+      "startsAt": "2026-12-01T00:00:00.000Z",
+      "note": "Club Cumming event",
+      "price": "Check source",
+      "sourceUrl": "https://clubcummingnyc.com/schedule/69h5g3hl4s448xw-ap6ye-gbapw-76y7x-2p4ns-982nm-be8rt-tdkkb-c3x5p-g8pdm-688an-f7t5h-dax2x-emb79-6gdw2-g8n9j-mj5f7-pba8y-kwj9t-e8k3m",
+      "venueId": "clubcumming",
+      "dataSource": "live"
+    },
+    {
+      "id": "clubcumming-2026-12-01-mondays-in-the-club-with-lance",
+      "title": "Mondays in the Club with Lance",
+      "startsAt": "2026-12-01T02:30:00.000Z",
+      "note": "Every Monday join us for  Horne and Hunter Canning. 9:30 pm show. No cover… ever! Request a song or get more info HERE .",
+      "price": "No cover",
+      "sourceUrl": "https://clubcummingnyc.com/schedule/4zxtyly3np2gz2h-bzgmd-xy38j-c489k-gk4jr-e8tsl-rlkbb-2ymdy-8rrdn-cdkp5-pmr23-mknje-hxmkp",
+      "venueId": "clubcumming",
+      "dataSource": "live"
+    },
+    {
+      "id": "clubcumming-2026-12-01-make-it-with-brini-maxwell",
+      "title": "Make It with Brini Maxwell",
+      "startsAt": "2026-12-01T23:00:00.000Z",
+      "note": "(formerly Knit @ Nite) is a weekly craft event. 6pm. No cover, two drink minimum.",
+      "price": "No cover",
+      "sourceUrl": "https://clubcummingnyc.com/schedule/9m94bn44p4czydk-hb4cr-kn8x3-e4f3r-st7ks-9acnk-l2exx-xm5js-jcknf-p2jrc-pz8rj-4fk64-dbzew",
+      "venueId": "clubcumming",
+      "dataSource": "live"
+    },
+    {
+      "id": "clubcumming-2026-12-02-drag-karaoke-with-miss-behave",
+      "title": "Drag Karaoke with Miss Behave",
+      "startsAt": "2026-12-02T02:00:00.000Z",
+      "note": "Join us for a drag karaoke extravaganza! Hosted by Miss Behave - come down to sing, drink and be messy! 10pm - No Cover!",
+      "price": "No cover",
+      "sourceUrl": "https://clubcummingnyc.com/schedule/2026/5/12/drag-queen-karaoke-with-miss-behave-dj828-9a2bs-w4tm6-d84jr-488dw-x9j8d-8fh8j-l2bzp-tr768-az99h-mytwe-kh97s-3bd5x-9cg32-xpksj-n7324-kskh4-9j7ch-nsa9w",
+      "venueId": "clubcumming",
+      "dataSource": "live"
+    },
+    {
+      "id": "clubcumming-2026-12-03-loose-lips-comedy-show",
+      "title": "Loose Lips Comedy Show",
+      "startsAt": "2026-12-03T00:00:00.000Z",
+      "note": "Loose Lips is the comedy show where oversharing is celebrated. Bring your hottest gossip and watch us spill it live! Hosted by Fallon Boles & Vass Kazee. Featuring New York’s most ",
+      "price": "$15 GA",
+      "sourceUrl": "https://clubcummingnyc.com/schedule/2026/12/2/loose-lips-comedy-show",
+      "venueId": "clubcumming",
+      "dataSource": "live"
+    },
+    {
+      "id": "clubcumming-2026-12-03-love-sex-magic-comedy-variety-show",
+      "title": "Love, Sex & Magic: Comedy Variety Show",
+      "startsAt": "2026-12-03T02:00:00.000Z",
+      "note": "\"Made me believe in magic\" - Jezebel \"Gorelick was an incredible host, and her lineup was exceptional\" - Jezebel Make your worries disappear at New York's sexiest comedy variety sh",
+      "price": "$15 GA",
+      "sourceUrl": "https://clubcummingnyc.com/schedule/2026/12/2/love-sex-amp-magic-comedy-variety-show",
+      "venueId": "clubcumming",
+      "dataSource": "live"
+    },
+    {
+      "id": "clubcumming-2026-12-04-beau-s-big-gay-trivia-show",
+      "title": "Beau's Big Gay Trivia Show",
+      "startsAt": "2026-12-04T00:00:00.000Z",
+      "note": "A pop culture drag trivia hosted by Beau Dega with drag shows and special prizes. With special guest Peach Bellini THURSDAY DECEMBER 3 from 7-9p at @clubcumming",
+      "price": "Check source",
+      "sourceUrl": "https://clubcummingnyc.com/schedule/bbgts-466sk-t8hmj-lw95g-adyes-hpr9y-lgs24-d5m2d-a4ygn-8jdsb-bdxap-ftand-3f5pj-lx2ah-kgs9j-ga865-ewznc-mpj3e",
+      "venueId": "clubcumming",
+      "dataSource": "live"
+    },
+    {
+      "id": "clubcumming-2026-12-05-romy-michele-s-afternoon-tea-dance",
+      "title": "Romy & Michele's Afternoon Tea Dance",
+      "startsAt": "2026-12-05T21:00:00.000Z",
+      "note": "A Romy & Michele themed afternoon dance party with Bright Light Bright Light. A new theme every week. 4pm. No cover.",
+      "price": "No cover",
+      "sourceUrl": "https://clubcummingnyc.com/schedule/lbzygmenenm5ztj",
+      "venueId": "clubcumming",
+      "dataSource": "live"
+    },
+    {
+      "id": "clubcumming-2026-12-08-mondays-in-the-club-with-lance",
+      "title": "Mondays in the Club with Lance",
+      "startsAt": "2026-12-08T02:30:00.000Z",
+      "note": "Every Monday join us for  Horne and Hunter Canning. 9:30 pm show. No cover… ever! Request a song or get more info HERE .",
+      "price": "No cover",
+      "sourceUrl": "https://clubcummingnyc.com/schedule/4zxtyly3np2gz2h-bzgmd-xy38j-c489k-gk4jr-e8tsl-rlkbb-2ymdy-8rrdn-cdkp5-pmr23-mknje-hxmkp-nxj6g",
+      "venueId": "clubcumming",
+      "dataSource": "live"
+    },
+    {
+      "id": "clubcumming-2026-12-08-make-it-with-brini-maxwell",
+      "title": "Make It with Brini Maxwell",
+      "startsAt": "2026-12-08T23:00:00.000Z",
+      "note": "(formerly Knit @ Nite) is a weekly craft event. 6pm. No cover, two drink minimum.",
+      "price": "No cover",
+      "sourceUrl": "https://clubcummingnyc.com/schedule/9m94bn44p4czydk-hb4cr-kn8x3-e4f3r-st7ks-9acnk-l2exx-xm5js-jcknf-p2jrc-pz8rj-4fk64-dbzew-p583y",
+      "venueId": "clubcumming",
+      "dataSource": "live"
+    },
+    {
+      "id": "clubcumming-2026-12-09-attention-deficit-disorder-cabaret",
+      "title": "Attention Deficit Disorder Cabaret",
+      "startsAt": "2026-12-09T01:30:00.000Z",
+      "note": "TWO SHOWS ONLY! This holiday season Angela Di Carlo returns to Club Cumming with 2 very special ATTENTION DEFICIT DISORDER CABARET SHOWS. There’s nothing more relaxing than treatin",
+      "price": "$20 GA",
+      "sourceUrl": "https://clubcummingnyc.com/schedule/2026/12/8/attention-deficit-disorder-cabaret",
+      "venueId": "clubcumming",
+      "dataSource": "live"
+    },
+    {
+      "id": "clubcumming-2026-12-09-drag-karaoke-with-miss-behave",
+      "title": "Drag Karaoke with Miss Behave",
+      "startsAt": "2026-12-09T03:00:00.000Z",
+      "note": "Join us for a drag karaoke extravaganza! Hosted by Miss Behave - come down to sing, drink and be messy! 10pm - No Cover!",
+      "price": "No cover",
+      "sourceUrl": "https://clubcummingnyc.com/schedule/2026/5/12/drag-queen-karaoke-with-miss-behave-dj828-9a2bs-w4tm6-d84jr-488dw-x9j8d-8fh8j-l2bzp-tr768-az99h-mytwe-kh97s-3bd5x-9cg32-xpksj-n7324-kskh4-9j7ch-nsa9w-fkyyx",
+      "venueId": "clubcumming",
+      "dataSource": "live"
+    },
+    {
+      "id": "clubcumming-2026-12-10-gorge-night-with-jake-cornell",
+      "title": "Gorge Night with Jake Cornell",
+      "startsAt": "2026-12-10T00:30:00.000Z",
+      "note": "New York comedian Jake Cornell brings his friends together once a month for a luxurious evening of comedy, cocktails, and perhaps a little drama. Featuring: TBA jakecornell.com 7:0",
+      "price": "$15 GA",
+      "sourceUrl": "https://clubcummingnyc.com/schedule/2026/12/9/gorge-night-with-jake-cornell",
+      "venueId": "clubcumming",
+      "dataSource": "live"
+    },
+    {
+      "id": "clubcumming-2026-12-11-the-revue-an-all-femme-variety-benefit-show",
+      "title": "The Revue (An All Femme Variety Benefit Show)",
+      "startsAt": "2026-12-11T00:30:00.000Z",
+      "note": "The Revue (An All Femme Variety Show Benefitting the Stonewall Community Foundation) The Revue is an all-femme variety cabaret show in NYC celebrating the artistry, humor, and powe",
+      "price": "$20",
+      "sourceUrl": "https://clubcummingnyc.com/schedule/2026/12/10/the-revue-an-all-femme-variety-benefit-show",
+      "venueId": "clubcumming",
+      "dataSource": "live"
+    },
+    {
+      "id": "clubcumming-2026-12-12-kim-david-smith-s-a-wery-weimar-christmas",
+      "title": "Kim David Smith's \"A Wery Weimar Christmas\"",
+      "startsAt": "2026-12-12T01:00:00.000Z",
+      "note": "KIM DAVID SMITH'S A WERY WEIMAR CHRISTMAS Musically directed by Tracy Stark , and featuring a cornucopia of special guests, including: Sidney Myer, Bright Light Bright Light, Xavie",
+      "price": "$25",
+      "sourceUrl": "https://clubcummingnyc.com/schedule/weryweimar26",
+      "venueId": "clubcumming",
+      "dataSource": "live"
+    },
+    {
+      "id": "clubcumming-2026-12-12-club-cumming-christmas-spectacular-spectacular",
+      "title": "Club Cumming Christmas Spectacular Spectacular!",
+      "startsAt": "2026-12-12T03:00:00.000Z",
+      "note": "The world may be ending, but the Christmas Spectacular Spectacular is alive and well at the clurb. The holidays are about gathering and politely tolerating family. So we are bringi",
+      "price": "$20",
+      "sourceUrl": "https://clubcummingnyc.com/schedule/xmasspectacular26",
+      "venueId": "clubcumming",
+      "dataSource": "live"
+    },
+    {
+      "id": "clubcumming-2026-12-12-romy-michele-s-afternoon-tea-dance",
+      "title": "Romy & Michele's Afternoon Tea Dance",
+      "startsAt": "2026-12-12T21:00:00.000Z",
+      "note": "A Romy & Michele themed afternoon dance party with Bright Light Bright Light. A new theme every week. 4pm. No cover.",
+      "price": "No cover",
+      "sourceUrl": "https://clubcummingnyc.com/schedule/lbzygmenenm5ztj-f7wsn",
+      "venueId": "clubcumming",
+      "dataSource": "live"
+    },
+    {
+      "id": "clubcumming-2026-12-13-get-down-holiday-edition-with-dj-e-n",
+      "title": "Get Down (Holiday Edition) with DJ E.N",
+      "startsAt": "2026-12-13T21:00:00.000Z",
+      "note": "Get Down with DJ E.N A Disco Funk Tea Dance It’s time to GET DOWN, holiday style. Get in the holiday spirit and dance with your friends to the best of disco and funk with beats by ",
+      "price": "No cover",
+      "sourceUrl": "https://clubcummingnyc.com/schedule/2026/12/13/get-down-holiday-edition-with-dj-en",
+      "venueId": "clubcumming",
+      "dataSource": "live"
+    },
+    {
+      "id": "clubcumming-2026-12-14-the-hanukkah-spectacular",
+      "title": "The Hanukkah Spectacular",
+      "startsAt": "2026-12-14T01:00:00.000Z",
+      "note": "The Hannukah Spectacular Tallulah Talons invites you to a Hanukkah themed extravaganza featuring themed performances, songs, and contests, followed by a dance party! Tallulah Talon",
+      "price": "$30",
+      "sourceUrl": "https://clubcummingnyc.com/schedule/2026/12/13/the-hanukkah-spectacular",
+      "venueId": "clubcumming",
+      "dataSource": "live"
+    },
+    {
+      "id": "clubcumming-2026-12-15-attention-deficit-disorder-cabaret",
+      "title": "Attention Deficit Disorder Cabaret",
+      "startsAt": "2026-12-15T00:00:00.000Z",
+      "note": "TWO SHOWS ONLY! This holiday season Angela Di Carlo returns to Club Cumming with 2 very special ATTENTION DEFICIT DISORDER CABARET SHOWS. There’s nothing more relaxing than treatin",
+      "price": "$20 GA",
+      "sourceUrl": "https://clubcummingnyc.com/schedule/2026/12/8/attention-deficit-disorder-cabaret-mj274",
+      "venueId": "clubcumming",
+      "dataSource": "live"
+    },
+    {
+      "id": "clubcumming-2026-12-15-mondays-in-the-club-with-lance",
+      "title": "Mondays in the Club with Lance",
+      "startsAt": "2026-12-15T02:30:00.000Z",
+      "note": "Every Monday join us for  Horne and Hunter Canning. 9:30 pm show. No cover… ever! Request a song or get more info HERE .",
+      "price": "No cover",
+      "sourceUrl": "https://clubcummingnyc.com/schedule/4zxtyly3np2gz2h-bzgmd-xy38j-c489k-gk4jr-e8tsl-rlkbb-2ymdy-8rrdn-cdkp5-pmr23-mknje-hxmkp-nxj6g-779yx",
+      "venueId": "clubcumming",
+      "dataSource": "live"
+    },
+    {
+      "id": "clubcumming-2026-12-15-make-it-with-brini-maxwell",
+      "title": "Make It with Brini Maxwell",
+      "startsAt": "2026-12-15T23:00:00.000Z",
+      "note": "(formerly Knit @ Nite) is a weekly craft event. 6pm. No cover, two drink minimum.",
+      "price": "No cover",
+      "sourceUrl": "https://clubcummingnyc.com/schedule/9m94bn44p4czydk-hb4cr-kn8x3-e4f3r-st7ks-9acnk-l2exx-xm5js-jcknf-p2jrc-pz8rj-4fk64-dbzew-p583y-y5j6a",
+      "venueId": "clubcumming",
+      "dataSource": "live"
+    },
+    {
+      "id": "clubcumming-2026-12-16-drag-karaoke-with-miss-behave",
+      "title": "Drag Karaoke with Miss Behave",
+      "startsAt": "2026-12-16T02:00:00.000Z",
+      "note": "Join us for a drag karaoke extravaganza! Hosted by Miss Behave - come down to sing, drink and be messy! 10pm - No Cover!",
+      "price": "No cover",
+      "sourceUrl": "https://clubcummingnyc.com/schedule/2026/5/12/drag-queen-karaoke-with-miss-behave-dj828-9a2bs-w4tm6-d84jr-488dw-x9j8d-8fh8j-l2bzp-tr768-az99h-mytwe-kh97s-3bd5x-9cg32-xpksj-n7324-kskh4-9j7ch-nsa9w-fkyyx-besch",
+      "venueId": "clubcumming",
+      "dataSource": "live"
+    },
+    {
+      "id": "clubcumming-2026-12-17-barefooting-through-the-snow-with-tom-hearn",
+      "title": "Barefooting Through The Snow with Tom Hearn",
+      "startsAt": "2026-12-17T00:00:00.000Z",
+      "note": "Join comedian Tom Hearn for the ultimate holiday happy hour. Barefooting Through the Snow is a festive love letter to Ina Garten and all things HoliSLAY! Get into the spirit with I",
+      "price": "$15 GA",
+      "sourceUrl": "https://clubcummingnyc.com/schedule/2026/12/16/barefooting-through-the-snow-with-tom-hearn",
+      "venueId": "clubcumming",
+      "dataSource": "live"
+    },
+    {
+      "id": "clubcumming-2026-12-17-barefooting-through-the-snow-with-tom-hearn-late-show",
+      "title": "Barefooting Through The Snow with Tom Hearn (Late Show)",
+      "startsAt": "2026-12-17T02:00:00.000Z",
+      "note": "Barefooting Through The Snow with Tom Hearn Join comedian Tom Hearn for the ultimate holiday happy hour. Barefooting Through the Snow is a festive love letter to Ina Garten and all",
+      "price": "$15 GA",
+      "sourceUrl": "https://clubcummingnyc.com/schedule/2026/12/16/barefooting-through-the-snow-with-tom-hearn-hwyda",
+      "venueId": "clubcumming",
+      "dataSource": "live"
+    },
+    {
+      "id": "clubcumming-2026-12-19-romy-michele-s-afternoon-tea-dance",
+      "title": "Romy & Michele's Afternoon Tea Dance",
+      "startsAt": "2026-12-19T21:00:00.000Z",
+      "note": "A Romy & Michele themed afternoon dance party with Bright Light Bright Light. A new theme every week. 4pm. No cover.",
+      "price": "No cover",
+      "sourceUrl": "https://clubcummingnyc.com/schedule/lbzygmenenm5ztj-f7wsn-28kas",
+      "venueId": "clubcumming",
+      "dataSource": "live"
+    },
+    {
+      "id": "clubcumming-2026-12-22-drag-king-bingo-with-cunning-stunt",
+      "title": "Drag King Bingo with Cunning Stunt",
+      "startsAt": "2026-12-22T00:00:00.000Z",
+      "note": "Club Cumming event",
+      "price": "Check source",
+      "sourceUrl": "https://clubcummingnyc.com/schedule/69h5g3hl4s448xw-ap6ye-gbapw-76y7x-2p4ns-982nm-be8rt-tdkkb-c3x5p-g8pdm-688an-f7t5h-dax2x-emb79-6gdw2-g8n9j-mj5f7-pba8y-kwj9t-e8k3m-ee45h",
+      "venueId": "clubcumming",
+      "dataSource": "live"
+    },
+    {
+      "id": "clubcumming-2026-12-22-mondays-in-the-club-with-lance",
+      "title": "Mondays in the Club with Lance",
+      "startsAt": "2026-12-22T02:30:00.000Z",
+      "note": "Every Monday join us for  Horne and Hunter Canning. 9:30 pm show. No cover… ever! Request a song or get more info HERE .",
+      "price": "No cover",
+      "sourceUrl": "https://clubcummingnyc.com/schedule/4zxtyly3np2gz2h-bzgmd-xy38j-c489k-gk4jr-e8tsl-rlkbb-2ymdy-8rrdn-cdkp5-pmr23-mknje-hxmkp-nxj6g-779yx-jyn3n",
+      "venueId": "clubcumming",
+      "dataSource": "live"
+    },
+    {
+      "id": "clubcumming-2026-12-22-make-it-with-brini-maxwell",
+      "title": "Make It with Brini Maxwell",
+      "startsAt": "2026-12-22T23:00:00.000Z",
+      "note": "(formerly Knit @ Nite) is a weekly craft event. 6pm. No cover, two drink minimum.",
+      "price": "No cover",
+      "sourceUrl": "https://clubcummingnyc.com/schedule/9m94bn44p4czydk-hb4cr-kn8x3-e4f3r-st7ks-9acnk-l2exx-xm5js-jcknf-p2jrc-pz8rj-4fk64-dbzew-p583y-y5j6a-r62yt",
+      "venueId": "clubcumming",
+      "dataSource": "live"
+    },
+    {
+      "id": "clubcumming-2026-12-23-drag-karaoke-with-miss-behave",
+      "title": "Drag Karaoke with Miss Behave",
+      "startsAt": "2026-12-23T02:00:00.000Z",
+      "note": "Join us for a drag karaoke extravaganza! Hosted by Miss Behave - come down to sing, drink and be messy! 10pm - No Cover!",
+      "price": "No cover",
+      "sourceUrl": "https://clubcummingnyc.com/schedule/2026/5/12/drag-queen-karaoke-with-miss-behave-dj828-9a2bs-w4tm6-d84jr-488dw-x9j8d-8fh8j-l2bzp-tr768-az99h-mytwe-kh97s-3bd5x-9cg32-xpksj-n7324-kskh4-9j7ch-nsa9w-fkyyx-besch-hcagj",
+      "venueId": "clubcumming",
+      "dataSource": "live"
+    },
+    {
+      "id": "clubcumming-2026-12-26-romy-michele-s-afternoon-tea-dance",
+      "title": "Romy & Michele's Afternoon Tea Dance",
+      "startsAt": "2026-12-26T21:00:00.000Z",
+      "note": "A Romy & Michele themed afternoon dance party with Bright Light Bright Light. A new theme every week. 4pm. No cover.",
+      "price": "No cover",
+      "sourceUrl": "https://clubcummingnyc.com/schedule/lbzygmenenm5ztj-f7wsn-28kas-74mmw",
+      "venueId": "clubcumming",
+      "dataSource": "live"
+    },
+    {
+      "id": "clubcumming-2026-12-29-drag-king-bingo-with-cunning-stunt",
+      "title": "Drag King Bingo with Cunning Stunt",
+      "startsAt": "2026-12-29T00:00:00.000Z",
+      "note": "Club Cumming event",
+      "price": "Check source",
+      "sourceUrl": "https://clubcummingnyc.com/schedule/69h5g3hl4s448xw-ap6ye-gbapw-76y7x-2p4ns-982nm-be8rt-tdkkb-c3x5p-g8pdm-688an-f7t5h-dax2x-emb79-6gdw2-g8n9j-mj5f7-pba8y-kwj9t-e8k3m-ee45h-6f8en",
+      "venueId": "clubcumming",
+      "dataSource": "live"
+    },
+    {
+      "id": "clubcumming-2026-12-29-mondays-in-the-club-with-lance",
+      "title": "Mondays in the Club with Lance",
+      "startsAt": "2026-12-29T02:30:00.000Z",
+      "note": "Every Monday join us for  Horne and Hunter Canning. 9:30 pm show. No cover… ever! Request a song or get more info HERE .",
+      "price": "No cover",
+      "sourceUrl": "https://clubcummingnyc.com/schedule/4zxtyly3np2gz2h-bzgmd-xy38j-c489k-gk4jr-e8tsl-rlkbb-2ymdy-8rrdn-cdkp5-pmr23-mknje-hxmkp-nxj6g-779yx-jyn3n-mmmgj",
+      "venueId": "clubcumming",
+      "dataSource": "live"
+    },
+    {
+      "id": "clubcumming-2026-12-29-make-it-with-brini-maxwell",
+      "title": "Make It with Brini Maxwell",
+      "startsAt": "2026-12-29T23:00:00.000Z",
+      "note": "(formerly Knit @ Nite) is a weekly craft event. 6pm. No cover, two drink minimum.",
+      "price": "No cover",
+      "sourceUrl": "https://clubcummingnyc.com/schedule/9m94bn44p4czydk-hb4cr-kn8x3-e4f3r-st7ks-9acnk-l2exx-xm5js-jcknf-p2jrc-pz8rj-4fk64-dbzew-p583y-y5j6a-t5ezs",
+      "venueId": "clubcumming",
+      "dataSource": "live"
+    },
+    {
+      "id": "clubcumming-2026-12-30-drag-karaoke-with-miss-behave",
+      "title": "Drag Karaoke with Miss Behave",
+      "startsAt": "2026-12-30T02:00:00.000Z",
+      "note": "Join us for a drag karaoke extravaganza! Hosted by Miss Behave - come down to sing, drink and be messy! 10pm - No Cover!",
+      "price": "No cover",
+      "sourceUrl": "https://clubcummingnyc.com/schedule/2026/5/12/drag-queen-karaoke-with-miss-behave-dj828-9a2bs-w4tm6-d84jr-488dw-x9j8d-8fh8j-l2bzp-tr768-az99h-mytwe-kh97s-3bd5x-9cg32-xpksj-n7324-kskh4-9j7ch-nsa9w-fkyyx-besch-hcagj-6zn67",
+      "venueId": "clubcumming",
+      "dataSource": "live"
+    },
+    {
+      "id": "bowerypalace-2026-11-29-busy-s-dead-collective-20-0",
+      "title": "Busy's Dead Collective",
+      "startsAt": "2026-11-29T01:00:00.000Z",
+      "note": "Bowery Palace listing",
+      "price": "$18.78",
+      "sourceUrl": "https://www.ticketweb.com/event/busys-dead-collective-bowery-palace-tickets/14414874?pl=boweryelectric&amp;REFID=clientsitewp",
+      "venueId": "bowerypalace",
+      "dataSource": "live"
+    },
+    {
+      "id": "bowerypalace-2026-11-29-audiopool-22-30",
+      "title": "AUDIOPOOL",
+      "startsAt": "2026-11-29T03:30:00.000Z",
+      "note": "Bowery Palace listing",
+      "price": "$14.12",
+      "sourceUrl": "https://www.ticketweb.com/event/audiopool-bowery-palace-tickets/14422324?pl=boweryelectric&amp;REFID=clientsitewp",
+      "venueId": "bowerypalace",
+      "dataSource": "live"
+    },
+    {
+      "id": "bowerypalace-2026-11-30-danny-ayala-electric-bug-darcy-moran-20-0",
+      "title": "Danny Ayala | Electric Bug | Darcy Moran",
+      "startsAt": "2026-11-30T01:00:00.000Z",
+      "note": "Bowery Palace listing",
+      "price": "$12.44",
+      "sourceUrl": "https://www.ticketweb.com/event/danny-ayala-electric-bug-bowery-palace-tickets/14310294?pl=boweryelectric&amp;REFID=clientsitewp",
+      "venueId": "bowerypalace",
+      "dataSource": "live"
+    },
+    {
+      "id": "bowerypalace-2026-12-01-ilm-productions-presents-new-music-r-b-19-30",
+      "title": "ILM Productions Presents: New Music R&B",
+      "startsAt": "2026-12-01T00:30:00.000Z",
+      "note": "Bowery Palace listing",
+      "price": "$21.02",
+      "sourceUrl": "https://www.ticketweb.com/event/ilm-productions-presents-new-music-bowery-palace-tickets/14414894?pl=boweryelectric&amp;REFID=clientsitewp",
+      "venueId": "bowerypalace",
+      "dataSource": "live"
+    },
+    {
+      "id": "bowerypalace-2026-12-02-the-last-waltz-nyc-3rd-annual-celebration-of-the-band-20-0",
+      "title": "The Last Waltz NYC: 3rd Annual Celebration of The Band",
+      "startsAt": "2026-12-02T01:00:00.000Z",
+      "note": "Bowery Palace listing",
+      "price": "Free",
+      "sourceUrl": "https://www.ticketweb.com/event/the-last-waltz-nyc-3rd-bowery-palace-tickets/14451304?pl=boweryelectric&amp;REFID=clientsitewp",
+      "venueId": "bowerypalace",
+      "dataSource": "live"
+    },
+    {
+      "id": "bowerypalace-2026-12-03-live-electronic-showcase-19-0",
+      "title": "Live Electronic Showcase",
+      "startsAt": "2026-12-03T00:00:00.000Z",
+      "note": "Bowery Palace listing",
+      "price": "Free",
+      "sourceUrl": "https://www.ticketweb.com/event/live-electronic-showcase-bowery-palace-tickets/14414914?pl=boweryelectric&amp;REFID=clientsitewp",
+      "venueId": "bowerypalace",
+      "dataSource": "live"
+    },
+    {
+      "id": "bowerypalace-2026-12-04-crazy-chester-tribute-to-the-band-erik-vincent-huey-20-0",
+      "title": "Crazy Chester: Tribute to The Band | Erik Vincent Huey",
+      "startsAt": "2026-12-04T01:00:00.000Z",
+      "note": "Bowery Palace listing",
+      "price": "$24.88",
+      "sourceUrl": "https://www.ticketweb.com/event/crazy-chester-tribute-to-the-bowery-palace-tickets/14292254?pl=boweryelectric&amp;REFID=clientsitewp",
+      "venueId": "bowerypalace",
+      "dataSource": "live"
+    },
+    {
+      "id": "bowerypalace-2026-12-05-the-current-kamila-kay-19-30",
+      "title": "The Current | Kamila Kay",
+      "startsAt": "2026-12-05T00:30:00.000Z",
+      "note": "Bowery Palace listing",
+      "price": "$18.78",
+      "sourceUrl": "https://www.ticketweb.com/event/the-current-kamila-kay-bowery-palace-tickets/14419124?pl=boweryelectric&amp;REFID=clientsitewp",
+      "venueId": "bowerypalace",
+      "dataSource": "live"
+    },
+    {
+      "id": "bowerypalace-2026-12-06-a-very-hoodless-hanukkah-20-30",
+      "title": "A Very Hoodless Hanukkah",
+      "startsAt": "2026-12-06T01:30:00.000Z",
+      "note": "Bowery Palace listing",
+      "price": "$12.44",
+      "sourceUrl": "https://www.ticketweb.com/event/a-very-hoodless-hanukkah-bowery-palace-tickets/14395404?pl=boweryelectric&amp;REFID=clientsitewp",
+      "venueId": "bowerypalace",
+      "dataSource": "live"
+    },
+    {
+      "id": "bowerypalace-2026-12-06-queers-of-noise-holigay-edition-17-0",
+      "title": "Queers of Noise: Holigay Edition",
+      "startsAt": "2026-12-06T22:00:00.000Z",
+      "note": "Bowery Palace listing",
+      "price": "$18.78",
+      "sourceUrl": "https://www.ticketweb.com/event/queers-of-noise-holigay-edition-bowery-palace-tickets/14427314?pl=boweryelectric&amp;REFID=clientsitewp",
+      "venueId": "bowerypalace",
+      "dataSource": "live"
+    },
+    {
+      "id": "bowerypalace-2026-12-07-colton-davies-darlin-industry-monk-21-30",
+      "title": "Colton Davies | Darlin' | Industry Monk",
+      "startsAt": "2026-12-07T02:30:00.000Z",
+      "note": "Bowery Palace listing",
+      "price": "$12.44",
+      "sourceUrl": "https://www.ticketweb.com/event/colton-davies-darlin-bowery-palace-tickets/14436684?pl=boweryelectric&amp;REFID=clientsitewp",
+      "venueId": "bowerypalace",
+      "dataSource": "live"
+    },
+    {
+      "id": "bowerypalace-2026-12-08-barstow-drive-cal-stamp-bright-copper-company-19-30",
+      "title": "Barstow Drive | Cal Stamp | Bright Copper Company",
+      "startsAt": "2026-12-08T00:30:00.000Z",
+      "note": "Bowery Palace listing",
+      "price": "$12.44",
+      "sourceUrl": "https://www.ticketweb.com/event/barstow-drive-cal-stamp-bowery-palace-tickets/14395504?pl=boweryelectric&amp;REFID=clientsitewp",
+      "venueId": "bowerypalace",
+      "dataSource": "live"
+    },
+    {
+      "id": "transpecos-2026-11-29-rozie-ramati-astoria-estro-19-0",
+      "title": "Rozie Ramati / Astoria / Estro",
+      "startsAt": "2026-11-29T00:00:00.000Z",
+      "note": "Trans-Pecos listing",
+      "price": "Ticketed",
+      "sourceUrl": "https://tickets.venuepilot.com/e/rozie-ramati-astoria-estro-2026-11-28-trans-pecos-ridgewood-queens-af99c4",
+      "venueId": "transpecos",
+      "dataSource": "live"
+    },
+    {
+      "id": "transpecos-2026-12-02-coco-smith-ava-mccoy-lev-snowe-dd-island-19-0",
+      "title": "Coco Smith / Ava McCoy / Lev Snowe / DD Island",
+      "startsAt": "2026-12-02T00:00:00.000Z",
+      "note": "Trans-Pecos listing",
+      "price": "Ticketed",
+      "sourceUrl": "https://tickets.venuepilot.com/e/coco-smith-ava-mccoy-lev-snowe-dd-island-2026-12-01-trans-pecos-ridgewood-queens-f00ad9",
+      "venueId": "transpecos",
+      "dataSource": "live"
+    },
+    {
+      "id": "transpecos-2026-12-03-sudfa-oral-natalia-catalan-knotted-19-0",
+      "title": "كوكتيل أغاني: Sudfa, Oral, Natalia Catalan, Knotted",
+      "startsAt": "2026-12-03T00:00:00.000Z",
+      "note": "Trans-Pecos listing",
+      "price": "Ticketed",
+      "sourceUrl": "https://tickets.venuepilot.com/e/7pm-al-dayra-natalia-catalan-oral-2026-12-02-trans-pecos-ridgewood-queens-a9b5c8?utm_source=ig&utm_medium=social&utm_content=link_in_bio",
+      "venueId": "transpecos",
+      "dataSource": "live"
+    },
+    {
+      "id": "transpecos-2026-12-04-xqt-presents-sacred-holes-wackoes-bbpue-cranes-lucius-newton-bersch-19-0",
+      "title": "xqt Presents: Sacred holes + Wackoes / bbpue / cranes / lucius / Newton Bersch",
+      "startsAt": "2026-12-04T00:00:00.000Z",
+      "note": "Trans-Pecos listing",
+      "price": "Ticketed",
+      "sourceUrl": "https://tickets.venuepilot.com/e/xqt-sacred-holes-wackoes-bbpue-cranes-lucius-newton-bersch-2026-12-03-trans-pecos-ridgewood-queens-07cab8",
+      "venueId": "transpecos",
+      "dataSource": "live"
+    },
+    {
+      "id": "transpecos-2026-12-05-the-drin-shirese-laughing-cocks-zz-haze-dj-sara-a-19-0",
+      "title": "The Drin / Shirese / Laughing Cocks / ZZ Haze / DJ Sara A",
+      "startsAt": "2026-12-05T00:00:00.000Z",
+      "note": "Trans-Pecos listing",
+      "price": "Ticketed",
+      "sourceUrl": "https://tickets.venuepilot.com/e/the-drin-shirese-laughing-cocks-zz-haze-dj-sara-a-2026-12-04-trans-pecos-ridgewood-queens-1d8b4d",
+      "venueId": "transpecos",
+      "dataSource": "live"
+    },
+    {
+      "id": "transpecos-2026-12-05-crush3d-nyc-debut-bmb-live-x-moves-nyc-23-0",
+      "title": "CRUSH3d (NYC Debut) — BMB Live x Moves.nyc",
+      "startsAt": "2026-12-05T04:00:00.000Z",
+      "note": "Trans-Pecos listing",
+      "price": "Ticketed",
+      "sourceUrl": "https://moves.nyc/events/crush3d-nyc-debut",
+      "venueId": "transpecos",
+      "dataSource": "live"
+    },
+    {
+      "id": "transpecos-2026-12-06-harto-fali-n-the-dallas-cowboys-gods-wisdom-touch-nirvana-19-0",
+      "title": "Harto Falión / The Dallas Cowboys / Gods Wisdom / Touch Nirvana",
+      "startsAt": "2026-12-06T00:00:00.000Z",
+      "note": "Trans-Pecos listing",
+      "price": "Ticketed",
+      "sourceUrl": "https://tickets.venuepilot.com/e/12-5-26-242703",
+      "venueId": "transpecos",
+      "dataSource": "live"
+    },
+    {
+      "id": "transpecos-2026-12-07-zoume-l-punk-caitlin-starr-cyderian-son-subi-against-the-world-19-0",
+      "title": "Zoume / L-Punk / Caitlin Starr / Cyderian Son / Subi Against the World",
+      "startsAt": "2026-12-07T00:00:00.000Z",
+      "note": "Trans-Pecos listing",
+      "price": "Ticketed",
+      "sourceUrl": "https://tickets.venuepilot.com/e/zoume-l-punk-caitlin-starr-cyderian-son-subi-against-the-world-2026-12-06-trans-pecos-ridgewood-queen-502f37",
+      "venueId": "transpecos",
+      "dataSource": "live"
+    },
+    {
+      "id": "transpecos-2026-12-10-limiter-sonofmidi-do-no-harm-djle-jet-red-19-0",
+      "title": "LIMITER: sonofmidi, Do no harm, djLE, JET RED!",
+      "startsAt": "2026-12-10T00:00:00.000Z",
+      "note": "Trans-Pecos listing",
+      "price": "Ticketed",
+      "sourceUrl": "https://tickets.venuepilot.com/e/limiter-sonofmidi-do-no-harm-djle-jet-red-2026-12-09-trans-pecos-ridgewood-queens-2d8b35",
+      "venueId": "transpecos",
+      "dataSource": "live"
+    },
+    {
+      "id": "transpecos-2026-12-17-gdp-record-release-curly-castro-teller-bank-nahreally-19-0",
+      "title": "GDP (Record Release) / Curly Castro / Teller Bank$ / NAHreally",
+      "startsAt": "2026-12-17T00:00:00.000Z",
+      "note": "Trans-Pecos listing",
+      "price": "Ticketed",
+      "sourceUrl": "https://tickets.venuepilot.com/e/gdp-record-release-curly-castro-teller-bank-nahreally-2026-12-16-trans-pecos-ridgewood-queens-7dc489",
+      "venueId": "transpecos",
+      "dataSource": "live"
+    },
+    {
+      "id": "transpecos-2026-12-18-moonbby-x-genius-present-be-genius-19-0",
+      "title": "moonbby x genius Present: Be Genius",
+      "startsAt": "2026-12-18T00:00:00.000Z",
+      "note": "Trans-Pecos listing",
+      "price": "Ticketed",
+      "sourceUrl": "https://tickets.venuepilot.com/e/moonbby-x-genius-present-be-genius-2026-12-17-trans-pecos-ridgewood-queens-2f1f90",
+      "venueId": "transpecos",
+      "dataSource": "live"
+    },
     {
       "venueId": "berlin",
       "title": "E.R.O.S. | Clorine | Effy Marella",
