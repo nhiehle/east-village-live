@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-29T18:44:32.208Z",
+  "fetchedAt": "2026-11-30T23:28:00.160Z",
   "adapterStatus": [
     {
       "venueId": "lucindas",
@@ -10,14 +10,14 @@
     {
       "venueId": "nublu",
       "ok": true,
-      "count": 12,
+      "count": 11,
       "message": "Loaded from venue page"
     },
     {
       "venueId": "nightclub101",
       "ok": false,
       "count": 0,
-      "message": "nightclub101 returned 530"
+      "message": "nightclub101 returned 506"
     },
     {
       "venueId": "berlin",
@@ -32,10 +32,10 @@
       "message": "mercury returned 403"
     },
     {
-      "venueId": "unknown",
-      "ok": false,
-      "count": 0,
-      "message": "The operation was aborted due to timeout"
+      "venueId": "ottos",
+      "ok": true,
+      "count": 26,
+      "message": "Loaded from venue page"
     },
     {
       "venueId": "drom",
@@ -64,7 +64,7 @@
     {
       "venueId": "hartbar",
       "ok": true,
-      "count": 53,
+      "count": 55,
       "message": "Loaded from venue page"
     },
     {
@@ -81,26 +81,6 @@
     }
   ],
   "events": [
-    {
-      "id": "nublu-2026-11-29-ini-19:00",
-      "title": "InI",
-      "startsAt": "2026-11-30T00:00:00.000Z",
-      "note": "Nublu 151",
-      "price": "Ticketed",
-      "sourceUrl": "https://shotgun.live/events/in-i",
-      "venueId": "nublu",
-      "dataSource": "live"
-    },
-    {
-      "id": "nublu-2026-11-29-12-30am-ilhan-ersahin-yusuke-yamamoto-gintas-janusonis-23:00",
-      "title": "& 12:30am Ilhan Ersahin, Yusuke Yamamoto, Gintas Janusonis",
-      "startsAt": "2026-11-30T04:00:00.000Z",
-      "note": "Nublu 151",
-      "price": "Ticketed",
-      "sourceUrl": "https://shotgun.live/events/ilhan-ersahin-yusuke-yamamoto-gintas-janusonis-12",
-      "venueId": "nublu",
-      "dataSource": "live"
-    },
     {
       "id": "nublu-2026-11-30-nico-jin-electric-pau-jorba-19:00",
       "title": "Nico Jin Electric & Pau Jorba",
@@ -202,23 +182,273 @@
       "dataSource": "live"
     },
     {
-      "id": "clubcumming-2026-11-29-the-canadian-thanksgiving-comedy-show",
-      "title": "The Canadian Thanksgiving Comedy Show",
-      "startsAt": "2026-11-29T23:30:00.000Z",
-      "note": "All good exports from the North come tariffed, and this show is now exception. Join Northern Stars Jacqueline Frances (The Beaver Show, Hustlers) and Sam Sferrazza (Just For Laughs",
-      "price": "$15 GA",
-      "sourceUrl": "https://clubcummingnyc.com/schedule/2026/11/29/the-canadian-thanksgiving-comedy-show",
-      "venueId": "clubcumming",
+      "id": "nublu-2026-12-06-subak-presents-casiopea-jam-night-vol-5-w-garden-variety-herbs-19:00",
+      "title": "Subak Presents: Casiopea Jam Night Vol 5 w/ Garden Variety Herbs",
+      "startsAt": "2026-12-07T00:00:00.000Z",
+      "note": "Nublu 151",
+      "price": "Ticketed",
+      "sourceUrl": "https://shotgun.live/events/subak-presents-casiopea-jam-night-vol",
+      "venueId": "nublu",
       "dataSource": "live"
     },
     {
-      "id": "clubcumming-2026-11-30-tran-magazine-presents-sunday-service",
-      "title": "Tran Magazine Presents... Sunday Service",
-      "startsAt": "2026-11-30T02:00:00.000Z",
-      "note": "💥11.29 9PM @TRANMAGAZINENYC SUNDAY SERVICE 🪽MUTUAL-AID FUNDRAISER for Akasha @44akasha44 💿 DJ @feoniixx | PERFORMANCES BY @jam.eden.nyc 🚪DOOR GODDESS @mashaguhlow 🪩SUNDAY SERV",
-      "price": "$5",
-      "sourceUrl": "https://clubcummingnyc.com/schedule/2026/11/29/tran-magazine-presents-sunday-service",
-      "venueId": "clubcumming",
+      "id": "ottos-2026-12-06-ghost-town-strut-w-dj-one-ice-jack-featuring-the-mermaid-and-mai-tai-mar",
+      "title": "Ghost Town Strut w/ DJ One Ice Jack & Featuring The Mermaid and Mai Tai Market",
+      "startsAt": "2026-12-06T22:00:00.000Z",
+      "note": "5PM DJ ONE ICE JACK spins Rockabilly, R&B, Punk and Soul. The Mermaid and Mai Tai Market features vintage, art, jewelry and other one of a kind wonders and oddities! Hosted by Miss Frizz Dazzle Vintage and each month featuring different guest vendors. 5pm-10pm. NEXT MARKETS: Oct 4 and Dec 6.",
+      "price": "Varies",
+      "sourceUrl": "https://www.ottosshrunkenhead.com/pages/events.php",
+      "venueId": "ottos",
+      "dataSource": "live"
+    },
+    {
+      "id": "ottos-2027-01-03-ghost-town-strut-w-dj-one-ice-jack-featuring-the-mermaid-and-mai-tai-mar",
+      "title": "Ghost Town Strut w/ DJ One Ice Jack & Featuring The Mermaid and Mai Tai Market",
+      "startsAt": "2027-01-03T22:00:00.000Z",
+      "note": "5PM DJ ONE ICE JACK spins Rockabilly, R&B, Punk and Soul. The Mermaid and Mai Tai Market features vintage, art, jewelry and other one of a kind wonders and oddities! Hosted by Miss Frizz Dazzle Vintage and each month featuring different guest vendors. 5pm-10pm. NEXT MARKETS: Oct 4 and Dec 6.",
+      "price": "Varies",
+      "sourceUrl": "https://www.ottosshrunkenhead.com/pages/events.php",
+      "venueId": "ottos",
+      "dataSource": "live"
+    },
+    {
+      "id": "ottos-2026-12-20-the-hipp-pipps-rock-n-roll-party-earlybird-special",
+      "title": "The Hipp Pipps Rock’n’Roll Party Earlybird Special!",
+      "startsAt": "2026-12-20T23:00:00.000Z",
+      "note": "6PM-9PM 3 bands in the back, 1 dj up front, 2 bartenders in between and you shakin’ yer tailfeather all over the place! No cover- just a whole lotta rock’n’roll!",
+      "price": "Free",
+      "sourceUrl": "https://www.ottosshrunkenhead.com/pages/events.php",
+      "venueId": "ottos",
+      "dataSource": "live"
+    },
+    {
+      "id": "ottos-2026-12-08-rockberta-s-rockin-revue-presents",
+      "title": "Rockberta’s Rockin’ Revue Presents:",
+      "startsAt": "2026-12-08T23:00:00.000Z",
+      "note": "6PM-8:45PM On the 2nd Tuesday of each month, East-Village musician Rockberta curates a lively, diverse night of cross-genre bands assembled in one line-up, to inspire live-music lovers to swing, sway and sing! Experience watching up-and-coming bands paired with established musicians in one energetic evening. Come early, wet your whistle at the bar, and stay for the night. Bring those dancing shoes, babies!",
+      "price": "Varies",
+      "sourceUrl": "https://www.ottosshrunkenhead.com/pages/events.php",
+      "venueId": "ottos",
+      "dataSource": "live"
+    },
+    {
+      "id": "ottos-2027-01-12-rockberta-s-rockin-revue-presents",
+      "title": "Rockberta’s Rockin’ Revue Presents:",
+      "startsAt": "2027-01-12T23:00:00.000Z",
+      "note": "6PM-8:45PM On the 2nd Tuesday of each month, East-Village musician Rockberta curates a lively, diverse night of cross-genre bands assembled in one line-up, to inspire live-music lovers to swing, sway and sing! Experience watching up-and-coming bands paired with established musicians in one energetic evening. Come early, wet your whistle at the bar, and stay for the night. Bring those dancing shoes, babies!",
+      "price": "Varies",
+      "sourceUrl": "https://www.ottosshrunkenhead.com/pages/events.php",
+      "venueId": "ottos",
+      "dataSource": "live"
+    },
+    {
+      "id": "ottos-2026-12-02-wednesday-open-mic",
+      "title": "Wednesday Open Mic",
+      "startsAt": "2026-12-02T22:00:00.000Z",
+      "note": "5PM-10:30PM EVERY FIRST AND THIRD WEDNESDAY OF THE MONTH. Hit this link for more info. Otto's Wednesday Open Mic",
+      "price": "Varies",
+      "sourceUrl": "https://www.ottosshrunkenhead.com/pages/events.php",
+      "venueId": "ottos",
+      "dataSource": "live"
+    },
+    {
+      "id": "ottos-2027-01-06-wednesday-open-mic",
+      "title": "Wednesday Open Mic",
+      "startsAt": "2027-01-06T22:00:00.000Z",
+      "note": "5PM-10:30PM EVERY FIRST AND THIRD WEDNESDAY OF THE MONTH. Hit this link for more info. Otto's Wednesday Open Mic",
+      "price": "Varies",
+      "sourceUrl": "https://www.ottosshrunkenhead.com/pages/events.php",
+      "venueId": "ottos",
+      "dataSource": "live"
+    },
+    {
+      "id": "ottos-2026-12-10-wednesday-band-open-mic",
+      "title": "WEDNESDAY BAND OPEN MIC",
+      "startsAt": "2026-12-10T00:00:00.000Z",
+      "note": "7PM-10PM Singers join the band! Email the Host Ira for more info. zadikow@hotmail.com",
+      "price": "Varies",
+      "sourceUrl": "https://www.ottosshrunkenhead.com/pages/events.php",
+      "venueId": "ottos",
+      "dataSource": "live"
+    },
+    {
+      "id": "ottos-2027-01-14-wednesday-band-open-mic",
+      "title": "WEDNESDAY BAND OPEN MIC",
+      "startsAt": "2027-01-14T00:00:00.000Z",
+      "note": "7PM-10PM Singers join the band! Email the Host Ira for more info. zadikow@hotmail.com",
+      "price": "Varies",
+      "sourceUrl": "https://www.ottosshrunkenhead.com/pages/events.php",
+      "venueId": "ottos",
+      "dataSource": "live"
+    },
+    {
+      "id": "ottos-2026-12-10-take-5",
+      "title": "🎯Take 5🎯",
+      "startsAt": "2026-12-10T00:00:00.000Z",
+      "note": "7PM-11PM DJ Yana Lil’Jerk and guests spin selections from the Cool Brittania era. Late 80s to early 2000s UK Indie, Indie Dance, Britpop, Shoegaze plus. All vinyl!",
+      "price": "Varies",
+      "sourceUrl": "https://www.ottosshrunkenhead.com/pages/events.php",
+      "venueId": "ottos",
+      "dataSource": "live"
+    },
+    {
+      "id": "ottos-2027-01-14-take-5",
+      "title": "🎯Take 5🎯",
+      "startsAt": "2027-01-14T00:00:00.000Z",
+      "note": "7PM-11PM DJ Yana Lil’Jerk and guests spin selections from the Cool Brittania era. Late 80s to early 2000s UK Indie, Indie Dance, Britpop, Shoegaze plus. All vinyl!",
+      "price": "Varies",
+      "sourceUrl": "https://www.ottosshrunkenhead.com/pages/events.php",
+      "venueId": "ottos",
+      "dataSource": "live"
+    },
+    {
+      "id": "ottos-2026-12-03-alice-s-house",
+      "title": "Alice's House",
+      "startsAt": "2026-12-03T23:00:00.000Z",
+      "note": "6PM DJ PITTER PAT He's back! Music consisting of 80's pop and......... Electrowave/Minimal sytnth/synth pop/EBM/ Industrial/Alternative Dance Dark Techno indie sleaze",
+      "price": "Varies",
+      "sourceUrl": "https://www.ottosshrunkenhead.com/pages/events.php",
+      "venueId": "ottos",
+      "dataSource": "live"
+    },
+    {
+      "id": "ottos-2026-12-10-alice-s-house",
+      "title": "Alice's House",
+      "startsAt": "2026-12-10T23:00:00.000Z",
+      "note": "6PM DJ PITTER PAT He's back! Music consisting of 80's pop and......... Electrowave/Minimal sytnth/synth pop/EBM/ Industrial/Alternative Dance Dark Techno indie sleaze",
+      "price": "Varies",
+      "sourceUrl": "https://www.ottosshrunkenhead.com/pages/events.php",
+      "venueId": "ottos",
+      "dataSource": "live"
+    },
+    {
+      "id": "ottos-2026-12-17-alice-s-house",
+      "title": "Alice's House",
+      "startsAt": "2026-12-17T23:00:00.000Z",
+      "note": "6PM DJ PITTER PAT He's back! Music consisting of 80's pop and......... Electrowave/Minimal sytnth/synth pop/EBM/ Industrial/Alternative Dance Dark Techno indie sleaze",
+      "price": "Varies",
+      "sourceUrl": "https://www.ottosshrunkenhead.com/pages/events.php",
+      "venueId": "ottos",
+      "dataSource": "live"
+    },
+    {
+      "id": "ottos-2026-12-24-alice-s-house",
+      "title": "Alice's House",
+      "startsAt": "2026-12-24T23:00:00.000Z",
+      "note": "6PM DJ PITTER PAT He's back! Music consisting of 80's pop and......... Electrowave/Minimal sytnth/synth pop/EBM/ Industrial/Alternative Dance Dark Techno indie sleaze",
+      "price": "Varies",
+      "sourceUrl": "https://www.ottosshrunkenhead.com/pages/events.php",
+      "venueId": "ottos",
+      "dataSource": "live"
+    },
+    {
+      "id": "ottos-2026-12-31-alice-s-house",
+      "title": "Alice's House",
+      "startsAt": "2026-12-31T23:00:00.000Z",
+      "note": "6PM DJ PITTER PAT He's back! Music consisting of 80's pop and......... Electrowave/Minimal sytnth/synth pop/EBM/ Industrial/Alternative Dance Dark Techno indie sleaze",
+      "price": "Varies",
+      "sourceUrl": "https://www.ottosshrunkenhead.com/pages/events.php",
+      "venueId": "ottos",
+      "dataSource": "live"
+    },
+    {
+      "id": "ottos-2027-01-07-alice-s-house",
+      "title": "Alice's House",
+      "startsAt": "2027-01-07T23:00:00.000Z",
+      "note": "6PM DJ PITTER PAT He's back! Music consisting of 80's pop and......... Electrowave/Minimal sytnth/synth pop/EBM/ Industrial/Alternative Dance Dark Techno indie sleaze",
+      "price": "Varies",
+      "sourceUrl": "https://www.ottosshrunkenhead.com/pages/events.php",
+      "venueId": "ottos",
+      "dataSource": "live"
+    },
+    {
+      "id": "ottos-2026-12-05-apfel-krebs-simone-presents-flip-flop-fly",
+      "title": "Apfel/Krebs/Simone Presents: FLIP FLOP & FLY!",
+      "startsAt": "2026-12-05T02:00:00.000Z",
+      "note": "9PM It's the first Friday of the month so it must be time for FLIP FLOP & FLY! That's right, come down to OTTO'S SHRUNKEN HEAD have a few Tiki drinks, put on your dancing shoes and check out the coolest sounds around! Dig the scene baby! Live music!",
+      "price": "Varies",
+      "sourceUrl": "https://www.ottosshrunkenhead.com/pages/events.php",
+      "venueId": "ottos",
+      "dataSource": "live"
+    },
+    {
+      "id": "ottos-2027-01-02-apfel-krebs-simone-presents-flip-flop-fly",
+      "title": "Apfel/Krebs/Simone Presents: FLIP FLOP & FLY!",
+      "startsAt": "2027-01-02T02:00:00.000Z",
+      "note": "9PM It's the first Friday of the month so it must be time for FLIP FLOP & FLY! That's right, come down to OTTO'S SHRUNKEN HEAD have a few Tiki drinks, put on your dancing shoes and check out the coolest sounds around! Dig the scene baby! Live music!",
+      "price": "Varies",
+      "sourceUrl": "https://www.ottosshrunkenhead.com/pages/events.php",
+      "venueId": "ottos",
+      "dataSource": "live"
+    },
+    {
+      "id": "ottos-2026-12-12-subway-to-skaville",
+      "title": "SUBWAY TO SKAVILLE",
+      "startsAt": "2026-12-12T01:00:00.000Z",
+      "note": "Subway to Skaville is your monthly ska party with a tiki twist, hosted the second Friday of every month at Otto’s Shrunken Head (East Village, NYC), and bringing you the best of the ska genre in all its styles. You’ll hear bands with traditional 60s influence to ska-core and everything in between, along with the best NYC selectors spinning you a potpourri of ska, rocksteady, reggae, and dub! Our shows feature a mix of local, regional, and touring bands. You never know who may be playing at the next subway stop!",
+      "price": "Varies",
+      "sourceUrl": "https://www.ottosshrunkenhead.com/pages/events.php",
+      "venueId": "ottos",
+      "dataSource": "live"
+    },
+    {
+      "id": "ottos-2027-01-09-subway-to-skaville",
+      "title": "SUBWAY TO SKAVILLE",
+      "startsAt": "2027-01-09T01:00:00.000Z",
+      "note": "Subway to Skaville is your monthly ska party with a tiki twist, hosted the second Friday of every month at Otto’s Shrunken Head (East Village, NYC), and bringing you the best of the ska genre in all its styles. You’ll hear bands with traditional 60s influence to ska-core and everything in between, along with the best NYC selectors spinning you a potpourri of ska, rocksteady, reggae, and dub! Our shows feature a mix of local, regional, and touring bands. You never know who may be playing at the next subway stop!",
+      "price": "Varies",
+      "sourceUrl": "https://www.ottosshrunkenhead.com/pages/events.php",
+      "venueId": "ottos",
+      "dataSource": "live"
+    },
+    {
+      "id": "ottos-2026-12-06-unsteady-freddie-s-surf-rock-shindig",
+      "title": "UNSTEADY FREDDIE'S SURF-ROCK SHINDIG",
+      "startsAt": "2026-12-06T01:00:00.000Z",
+      "note": "8PM UNSTEADY FREDDIE known as \"The Ed Sullivan of Surf\", is a passionate cheerleader for the instrumental surf-beat music genre. This is due to his wildly popular Monthly SURF-ROCK SHINDIG concert series which he has been running successfully at a tiki bar in NYC called OTTO's SHRUNKEN HEAD, featuring reverb-drenched bands every first Saturday of the Month!! And no shows are ever alike!! He is also known for his internet radio show, TWANG SHEBANG. Unsteady Freddie archives a lot of live music events, such as those at OTTO's, which can be viewed at his YouTube Channel",
+      "price": "Varies",
+      "sourceUrl": "https://www.ottosshrunkenhead.com/pages/events.php",
+      "venueId": "ottos",
+      "dataSource": "live"
+    },
+    {
+      "id": "ottos-2027-01-03-unsteady-freddie-s-surf-rock-shindig",
+      "title": "UNSTEADY FREDDIE'S SURF-ROCK SHINDIG",
+      "startsAt": "2027-01-03T01:00:00.000Z",
+      "note": "8PM UNSTEADY FREDDIE known as \"The Ed Sullivan of Surf\", is a passionate cheerleader for the instrumental surf-beat music genre. This is due to his wildly popular Monthly SURF-ROCK SHINDIG concert series which he has been running successfully at a tiki bar in NYC called OTTO's SHRUNKEN HEAD, featuring reverb-drenched bands every first Saturday of the Month!! And no shows are ever alike!! He is also known for his internet radio show, TWANG SHEBANG. Unsteady Freddie archives a lot of live music events, such as those at OTTO's, which can be viewed at his YouTube Channel",
+      "price": "Varies",
+      "sourceUrl": "https://www.ottosshrunkenhead.com/pages/events.php",
+      "venueId": "ottos",
+      "dataSource": "live"
+    },
+    {
+      "id": "ottos-2026-12-13-the-empire-state-soul-club",
+      "title": "The Empire State Soul Club",
+      "startsAt": "2026-12-13T02:00:00.000Z",
+      "note": "9PM After 8 years with Soulfinger! Connie T. Empress is returning to her roots with The Empire State Soul Club monthly dance parties at Otto's starting January 2025. Every 2nd Saturday expect to hear new djs, plus ones you know and love all playing so you get the feelin' deep down to your toes! Genres spanning Classic to Latin, Boogaloo, Northern/Southern, soul adjacent crossover and modern 45s will fill your senses in every way. You CAN'T sit down!",
+      "price": "Varies",
+      "sourceUrl": "https://www.ottosshrunkenhead.com/pages/events.php",
+      "venueId": "ottos",
+      "dataSource": "live"
+    },
+    {
+      "id": "ottos-2027-01-10-the-empire-state-soul-club",
+      "title": "The Empire State Soul Club",
+      "startsAt": "2027-01-10T02:00:00.000Z",
+      "note": "9PM After 8 years with Soulfinger! Connie T. Empress is returning to her roots with The Empire State Soul Club monthly dance parties at Otto's starting January 2025. Every 2nd Saturday expect to hear new djs, plus ones you know and love all playing so you get the feelin' deep down to your toes! Genres spanning Classic to Latin, Boogaloo, Northern/Southern, soul adjacent crossover and modern 45s will fill your senses in every way. You CAN'T sit down!",
+      "price": "Varies",
+      "sourceUrl": "https://www.ottosshrunkenhead.com/pages/events.php",
+      "venueId": "ottos",
+      "dataSource": "live"
+    },
+    {
+      "id": "ottos-2026-12-27-get-weird",
+      "title": "GET WEIRD",
+      "startsAt": "2026-12-27T00:00:00.000Z",
+      "note": "7PM GET WEIRD is a rock and roll party featuring wild live bands, while DJ GREG-GORY and guests spin garage rock, surf, punk, psychobilly and more to the delights of all trash weirdos everywhere.”",
+      "price": "Varies",
+      "sourceUrl": "https://www.ottosshrunkenhead.com/pages/events.php",
+      "venueId": "ottos",
       "dataSource": "live"
     },
     {
@@ -252,9 +482,19 @@
       "dataSource": "live"
     },
     {
+      "id": "clubcumming-2026-12-02-ej-garlands-presents-songs-on-6",
+      "title": "EJ Garlands Presents: Songs on 6",
+      "startsAt": "2026-12-02T01:30:00.000Z",
+      "note": "EJ Garlands leaves the band at home and spends the evening accompanying himself in “Songs on 6.” Stop by Club Cumming for a casual “pay what you can” concert while EJ warms up the ",
+      "price": "Check source",
+      "sourceUrl": "https://clubcummingnyc.com/schedule/2026/12/1/ej-garlands-presents-songs-on-6",
+      "venueId": "clubcumming",
+      "dataSource": "live"
+    },
+    {
       "id": "clubcumming-2026-12-02-drag-karaoke-with-miss-behave",
       "title": "Drag Karaoke with Miss Behave",
-      "startsAt": "2026-12-02T02:00:00.000Z",
+      "startsAt": "2026-12-02T03:00:00.000Z",
       "note": "Join us for a drag karaoke extravaganza! Hosted by Miss Behave - come down to sing, drink and be messy! 10pm - No Cover!",
       "price": "No cover",
       "sourceUrl": "https://clubcummingnyc.com/schedule/2026/5/12/drag-queen-karaoke-with-miss-behave-dj828-9a2bs-w4tm6-d84jr-488dw-x9j8d-8fh8j-l2bzp-tr768-az99h-mytwe-kh97s-3bd5x-9cg32-xpksj-n7324-kskh4-9j7ch-nsa9w",
@@ -298,6 +538,16 @@
       "note": "A Romy & Michele themed afternoon dance party with Bright Light Bright Light. A new theme every week. 4pm. No cover.",
       "price": "No cover",
       "sourceUrl": "https://clubcummingnyc.com/schedule/lbzygmenenm5ztj",
+      "venueId": "clubcumming",
+      "dataSource": "live"
+    },
+    {
+      "id": "clubcumming-2026-12-06-the-club-cumming-art-show-holiday-market",
+      "title": "The Club Cumming Art Show & Holiday Market",
+      "startsAt": "2026-12-06T21:00:00.000Z",
+      "note": "Club Cumming event",
+      "price": "Check source",
+      "sourceUrl": "https://clubcummingnyc.com/schedule/2026/12/6/the-club-cumming-art-show-amp-holiday-market",
       "venueId": "clubcumming",
       "dataSource": "live"
     },
@@ -572,21 +822,11 @@
       "dataSource": "live"
     },
     {
-      "id": "bowerypalace-2026-11-30-danny-ayala-electric-bug-darcy-moran-20-0",
-      "title": "Danny Ayala | Electric Bug | Darcy Moran",
-      "startsAt": "2026-11-30T01:00:00.000Z",
-      "note": "Bowery Palace listing",
-      "price": "$18.78",
-      "sourceUrl": "https://www.ticketweb.com/event/danny-ayala-electric-bug-bowery-palace-tickets/14310294?pl=boweryelectric&amp;REFID=clientsitewp",
-      "venueId": "bowerypalace",
-      "dataSource": "live"
-    },
-    {
       "id": "bowerypalace-2026-12-01-ilm-productions-presents-new-music-r-b-19-30",
       "title": "ILM Productions Presents: New Music R&B",
       "startsAt": "2026-12-01T00:30:00.000Z",
       "note": "Bowery Palace listing",
-      "price": "$21.02",
+      "price": "$27.11",
       "sourceUrl": "https://www.ticketweb.com/event/ilm-productions-presents-new-music-bowery-palace-tickets/14414894?pl=boweryelectric&amp;REFID=clientsitewp",
       "venueId": "bowerypalace",
       "dataSource": "live"
@@ -688,6 +928,16 @@
       "note": "Bowery Palace listing",
       "price": "$12.44",
       "sourceUrl": "https://www.ticketweb.com/event/brett-cameron-steinberg-outer-bowery-palace-tickets/14419134?pl=boweryelectric&amp;REFID=clientsitewp",
+      "venueId": "bowerypalace",
+      "dataSource": "live"
+    },
+    {
+      "id": "bowerypalace-2026-12-11-reigning-sound-the-country-westerns-21-30",
+      "title": "Reigning Sound | The Country Westerns",
+      "startsAt": "2026-12-11T02:30:00.000Z",
+      "note": "Bowery Palace listing",
+      "price": "$24.88",
+      "sourceUrl": "https://www.ticketweb.com/event/reigning-sound-the-country-bowery-palace-tickets/14392854?pl=boweryelectric&amp;REFID=clientsitewp",
       "venueId": "bowerypalace",
       "dataSource": "live"
     },
@@ -802,20 +1052,20 @@
       "dataSource": "live"
     },
     {
-      "id": "hartbar-2026-12-19-happy-almost-christmas-in-bushwick-18-30",
-      "title": "HAPPY ALMOST CHRISTMAS IN BUSHWICK!",
-      "startsAt": "2026-12-19T23:30:00.000Z",
-      "note": "HAPPY ALMOST CHRISTMAS IN BUSHWICK!<br>$10 ADVANCE; $15 DAY OF SHOW<br><u><a href=\"https://www.eventim.us/event/CopilotsChermMotorcycle-DiariesDead-Useless-Hearts/703715\" target=\"_blank\"><u><u>TICKETS</u></u></a></u><br>Doors at 6:30PM<br><br>7pm Copilots (instagram.com/copilotsnyc)<br>8pm Cherm (instagram.com/thechermproject)<br>9pm Motorcycle Diaries (instagram.com/motodiariesband)<br>10pm Dead Useless Hearts (instagram.com/deaduselesshearts)",
+      "id": "hartbar-2026-12-13-femmerock-19-0",
+      "title": "FEMMEROCK!",
+      "startsAt": "2026-12-13T00:00:00.000Z",
+      "note": "FEMMEROCK!<br>$10 advance $15 day of show<br>Doors at 6PM<br><br>7pm strudlmaus (instagram.com/strudlmaus)<br>8pm Stella &amp; the Rockets (instagram.com/stellabiase)<br>9pm Keddjra (instagram.com/keddjra)<br>10pm PAULA T (instagram.com/paulatartell)<br><br><u><a href=\"https://www.eventim.us/event/FEMMEROCK-strudlmausStella-and-the-RocketsKeddjraPAULA-T/702525\" target=\"_blank\"><u>https://www.eventim.us/event/FEMMEROCK-strudlmausStella-and-the-RocketsKeddjraPAULA-T/702525</u></a></u>",
       "price": "$10",
       "sourceUrl": "https://www.hartbarnyc.com/shows",
       "venueId": "hartbar",
       "dataSource": "live"
     },
     {
-      "id": "hartbar-2026-12-13-femmerock-19-0",
-      "title": "FEMMEROCK!",
-      "startsAt": "2026-12-13T00:00:00.000Z",
-      "note": "FEMMEROCK!<br>$10 advance $15 day of show<br>Doors at 6PM<br><br>7pm strudlmaus (instagram.com/strudlmaus)<br>8pm Stella &amp; the Rockets (instagram.com/stellabiase)<br>9pm Keddjra (instagram.com/keddjra)<br>10pm PAULA T (instagram.com/paulatartell)<br><br><u><a href=\"https://www.eventim.us/event/FEMMEROCK-strudlmausStella-and-the-RocketsKeddjraPAULA-T/702525\" target=\"_blank\"><u>https://www.eventim.us/event/FEMMEROCK-strudlmausStella-and-the-RocketsKeddjraPAULA-T/702525</u></a></u>",
+      "id": "hartbar-2026-12-19-happy-almost-christmas-in-bushwick-18-30",
+      "title": "HAPPY ALMOST CHRISTMAS IN BUSHWICK!",
+      "startsAt": "2026-12-19T23:30:00.000Z",
+      "note": "HAPPY ALMOST CHRISTMAS IN BUSHWICK!<br>$10 ADVANCE; $15 DAY OF SHOW<br><u><a href=\"https://www.eventim.us/event/CopilotsChermMotorcycle-DiariesDead-Useless-Hearts/703715\" target=\"_blank\"><u><u>TICKETS</u></u></a></u><br>Doors at 6:30PM<br><br>7pm Copilots (instagram.com/copilotsnyc)<br>8pm Cherm (instagram.com/thechermproject)<br>9pm Motorcycle Diaries (instagram.com/motodiariesband)<br>10pm Dead Useless Hearts (instagram.com/deaduselesshearts)",
       "price": "$10",
       "sourceUrl": "https://www.hartbarnyc.com/shows",
       "venueId": "hartbar",
@@ -832,170 +1082,20 @@
       "dataSource": "live"
     },
     {
-      "id": "hartbar-2027-01-24-meating-of-the-minds-a-gathering-of-nyc-punks-and-metalheads-19-30",
-      "title": "Meating of the Minds: A gathering of NYC punks and metalheads",
-      "startsAt": "2027-01-24T00:30:00.000Z",
-      "note": "Meating of the Minds: A gathering of NYC punks and metalheads<br>$10<br><br>8pm--Sift @<a href=\"https://www.instagram.com/sift.band/\" target=\"_blank\">sift.band</a><br>9pm-Trash Romantics<br>10pm-Train Traffic<br>11pm-Shirthole",
-      "price": "$10",
-      "sourceUrl": "https://www.hartbarnyc.com/shows",
-      "venueId": "hartbar",
-      "dataSource": "live"
-    },
-    {
-      "id": "hartbar-2027-02-20-bushwick-bonanza-18-0",
-      "title": "BUSHWICK BONANZA!!!",
-      "startsAt": "2027-02-20T23:00:00.000Z",
-      "note": "BUSHWICK BONANZA!!!<br>$10 advnce; $15 day of show<br><br>7pm Loose Match @<a href=\"http://instagram.com/loosematchband\" target=\"_blank\"><u>loosematchband</u></a><br>8pm Povverchords @<a href=\"http://instagram.com/povverchords\" target=\"_blank\"><u>povverchords</u></a><br>9pm Meadows @<a href=\"http://instagram.com/meadows.ny\" target=\"_blank\"><u>meadows.ny</u></a><br>10pm Decoy 44 @<a href=\"http://instagram.com/decoy44band\" target=\"_blank\"><u>decoy44band</u></a><br><br><u><a href=\"https://www.eventim.us/event/Loose-MatchPovverchordsMeadowsDecoy-44/709273\" target=\"_blank\"><u>https://www.eventim.us/event/Loose-MatchPovverchordsMeadowsDecoy-44/709273</u></a></u>",
-      "price": "$10",
-      "sourceUrl": "https://www.hartbarnyc.com/shows",
-      "venueId": "hartbar",
-      "dataSource": "live"
-    },
-    {
-      "id": "hartbar-2027-02-12-broken-heart-night-at-hart-bar-headlining-bomb-valley-19-30",
-      "title": "Broken Heart Night at Hart bar headlining Bomb Valley",
-      "startsAt": "2027-02-12T00:30:00.000Z",
-      "note": "Broken Heart Night at Hart bar headlining Bomb Valley<br>$12<br>7:30 Doors<br><br>7:45 Jo Mercado @<a href=\"https://www.instagram.com/jomercadomusic\" target=\"_blank\"><u><u>jomercadomusic</u></u></a><br>8:20 sistah @<a href=\"https://www.instagram.com/sistahpunk\" target=\"_blank\"><u><u>sistahpunk</u></u></a><br>8:55 Already Late<br>9:40 chaos pixie @<a href=\"https://www.instagram.com/chaospixienyc\" target=\"_blank\"><u><u>chaospixienyc</u></u></a><br>10:25 Bomb Valley @<a href=\"https://www.instagram.com/bombvalley\" target=\"_blank\"><u><u>bombvalley</u></u></a>",
-      "price": "$12",
-      "sourceUrl": "https://www.hartbarnyc.com/shows",
-      "venueId": "hartbar",
-      "dataSource": "live"
-    },
-    {
-      "id": "hartbar-2027-03-24-bushwick-bang-18-30",
-      "title": "BUSHWICK BANG!!!",
-      "startsAt": "2027-03-24T22:30:00.000Z",
-      "note": "BUSHWICK BANG!!!<br>$10 advance; $15 day of show<br><br>7pm Water For Thieves (<a href=\"http://instagram.com/waterforthieves\" target=\"_blank\">instagram.com/waterforthieves</a><wbr />)<br>8pm Ulitsa Vostok (<a href=\"http://instagram.com/ulitsavostok\" target=\"_blank\">instagram.com/ulitsavostok</a>)<br>9pm Cairoskill (<a href=\"http://instagram.com/cairoskill\" target=\"_blank\">instagram.com/cairoskill</a>)<br>10pm The Gay Ramones (<a href=\"http://instagram.com/thegayramones\" target=\"_blank\">instagram.com/thegayramones</a>)<br><br>ADVANCE TICKETS: <a href=\"https://www.eventim.us/event/Water-For-ThievesUlitsa-VostokCairoskillsThe-Gay-Ramones/710423\" target=\"_blank\">https://www.eventim.us/event/<wbr />Water-For-ThievesUlitsa-<wbr />VostokCairoskillsThe-Gay-<wbr />Ramones/710423</a><br><u><br></u>",
-      "price": "$10",
-      "sourceUrl": "https://www.hartbarnyc.com/shows",
-      "venueId": "hartbar",
-      "dataSource": "live"
-    },
-    {
-      "id": "hartbar-2027-02-24-bushwick-blowout-18-30",
-      "title": "BUSHWICK BLOWOUT!!!",
-      "startsAt": "2027-02-24T23:30:00.000Z",
-      "note": "BUSHWICK BLOWOUT!!!<br>$10 advance; $15 day of show<br>Doors at 6:30PM<br><br>7pm An Ugly Death (<a href=\"http://instagram.com/an.ugly.death\" target=\"_blank\">instagram.com/an.ugly.death</a>)<br>8pm Austin &amp; The Bamboozlers (<a href=\"http://instagram.com/livewronglivelong\" target=\"_blank\">instagram.com/<wbr />livewronglivelong</a>)<br>9pm Pizza Guy (<a href=\"http://instagram.com/pizzaguymusic\" target=\"_blank\">instagram.com/pizzaguymusic</a>)<br>10pm Paraglode (<a href=\"http://instagram.com/paraglodemusic\" target=\"_blank\">instagram.com/paraglodemusic</a>)<br><br>ADVANCE TICKETS: <a href=\"https://www.eventim.us/event/An-Ugly-DeathAustin-and-The-BamboozlersPizza-GuyParaglode/708073\" target=\"_blank\">https://www.eventim.us/event/<wbr />An-Ugly-DeathAustin-and-The-<wbr />BamboozlersPizza-GuyParaglode/<wbr />708073</a>",
-      "price": "$10",
-      "sourceUrl": "https://www.hartbarnyc.com/shows",
-      "venueId": "hartbar",
-      "dataSource": "live"
-    },
-    {
-      "id": "hartbar-2027-01-30-a-punk-island-benefit-hands-first-marimacha-part-time-trauma-bad-diploma-18-30",
-      "title": "A Punk Island Benefit: Hands First / Marimacha / Part Time Trauma / Bad Diplomat",
-      "startsAt": "2027-01-30T23:30:00.000Z",
-      "note": "A Punk Island Benefit: Hands First / Marimacha / Part Time Trauma / Bad Diplomat<br>@collective.scream <br>$15-20 Suggested Donation<br>6:30 doors open<br><br>7:00-7:35 Bad Diplomat <a href=\"https://www.instagram.com/baddiplomatband\" target=\"_blank\"><u><u>@baddiplomatband</u></u></a> <br>7:55-8:30 Part Time Trauma <a href=\"https://www.instagram.com/parttimetrauma/?hl=en\" target=\"_blank\"><u><u>@parttimetrauma</u></u></a> <br>8:50-9:25 Marimacha <a href=\"https://www.instagram.com/marimachaband/\" target=\"_blank\"><u><u>@marimachaband</u></u></a><br>9:45-10:20 Hands First <a href=\"https://www.instagram.com/handsfirstband/?hl=en\" target=\"_blank\"><u><u>@handsfirstband</u></u></a>",
+      "id": "hartbar-2026-12-10-tealeaf-presents-retrosex-cussing-hannah-g-tbd-18-30",
+      "title": "TEALEAF PRESENTS: RETROSEX / Cussing / Hannah G / TBD",
+      "startsAt": "2026-12-10T23:30:00.000Z",
+      "note": "TEALEAF PRESENTS: RETROSEX / Cussing / Hannah G / TBD<br>$15 advance / $20 day of show<br>630pm DOORS<br><br>7pm - Hannah G<br>8pm - TBD<br>9pm - Cussing<br>10pm - RETROSEX<br><br><u><a href=\"https://www.eventbrite.com/e/2002080489639?aff=oddtdtcreator\" target=\"_blank\"><u>https://www.eventbrite.com/e/2002080489639?aff=oddtdtcreator</u></a></u>",
       "price": "$15",
       "sourceUrl": "https://www.hartbarnyc.com/shows",
       "venueId": "hartbar",
       "dataSource": "live"
     },
     {
-      "id": "hartbar-2026-12-02-sean-dekel-x-early-worm-x-gavon-mitchell-19-30",
-      "title": "Sean Dekel X Early Worm X Gavon Mitchell",
-      "startsAt": "2026-12-02T00:30:00.000Z",
-      "note": "Sean Dekel X Early Worm X Gavon Mitchell <br>$10<br>730pm DOORS<br><br>Alice Carolyn Mason @<a href=\"https://www.instagram.com/alicecarolynmason?dlrf=OGJhazBhN2w5aW1i\" target=\"_blank\"><u>alicecarolynmason</u></a><br>Gavon Mitchell (band) @<a href=\"https://www.instagram.com/gavonmitchell?mdxt=MWJ2aGE5dXNlYm1tcg==\" target=\"_blank\"><u>gavonmitchell</u></a><br>Sean Dekel (band) @<a href=\"https://www.instagram.com/sean.dekel?dlrf=MTh6d283NmZkNG5ybg%3D%3D&amp;utm_source=qr\" target=\"_blank\"><u>sean.dekel</u></a><br>Liam Hastings @<a href=\"https://www.instagram.com/blipthefifth?obrf=MTE2ZTBjeXFmem4wOA==\" target=\"_blank\"><u>blipthefifth</u></a>",
-      "price": "$10",
-      "sourceUrl": "https://www.hartbarnyc.com/shows",
-      "venueId": "hartbar",
-      "dataSource": "live"
-    },
-    {
-      "id": "hartbar-2026-12-09-archangel-of-the-wasteland-19-30",
-      "title": "Archangel of the Wasteland",
-      "startsAt": "2026-12-09T00:30:00.000Z",
-      "note": "Archangel of the Wasteland<br>$15<br>7:30 doors<br><br>Wild Lawn <br>Tulliz<br>Highlighter Rabies<br>Archangel of the wasteland @<a href=\"https://www.instagram.com/archangel_ofthewasteland/\" target=\"_blank\"><u><u>archangel_ofthewasteland</u></u></a><a href=\"https://www.instagram.com/archangel_ofthewasteland/\" target=\"_blank\"><u><br></u></a>",
-      "price": "$15",
-      "sourceUrl": "https://www.hartbarnyc.com/shows",
-      "venueId": "hartbar",
-      "dataSource": "live"
-    },
-    {
-      "id": "hartbar-2027-01-10-n-girl-order-presents-n-year-same-angst-post-nye-nu-metal-resolution-par-23-30",
-      "title": "Nü Girl Order Presents: Nü Year, Same Angst: Post-NYE Nu-Metal Resolution Party",
-      "startsAt": "2027-01-10T04:30:00.000Z",
-      "note": "Nü Girl Order Presents: Nü Year, Same Angst: Post-NYE Nu-Metal Resolution Party @thenugirlorder $5 cover (free after 2:30 AM) Doors at Midnight DJ Nü Dez – All-night Nu-Metal DJ set",
-      "price": "$5",
-      "sourceUrl": "https://www.hartbarnyc.com/shows",
-      "venueId": "hartbar",
-      "dataSource": "live"
-    },
-    {
-      "id": "hartbar-2027-01-16-nyc-femmerock-fest-18-30",
-      "title": "NYC FEMMEROCK FEST!",
-      "startsAt": "2027-01-16T23:30:00.000Z",
-      "note": "NYC FEMMEROCK FEST!<br>$10 advance; $15 day of show<br><br>7pm Ritz (instagram.com/itsritzmusic)<br>8pm stems (instagram.com/stemstheband)<br>9pm Selfish (instagram.com/selfish_the_band)<br>10pm BLESSER (instagram.com/blesserband)<br><br><u><a href=\"https://www.eventim.us/event/NYC-FEMMEROCK-FEST-RitzstemsSelfishBLESSER/709045\" target=\"_blank\"><u>https://www.eventim.us/event/NYC-FEMMEROCK-FEST-RitzstemsSelfishBLESSER/709045</u></a></u>",
-      "price": "$10",
-      "sourceUrl": "https://www.hartbarnyc.com/shows",
-      "venueId": "hartbar",
-      "dataSource": "live"
-    },
-    {
-      "id": "hartbar-2026-12-16-live-underground-19-0",
-      "title": "Live Underground",
-      "startsAt": "2026-12-16T00:00:00.000Z",
-      "note": "Live Underground $10 Doors at 7PM 8pm save for later 9pm sky chick 10pm sea gloss 11pm tba",
-      "price": "$10",
-      "sourceUrl": "https://www.hartbarnyc.com/shows",
-      "venueId": "hartbar",
-      "dataSource": "live"
-    },
-    {
-      "id": "hartbar-2026-12-03-music-manipulation-and-corruption-mountain-19-30",
-      "title": "Music \"Manipulation and Corruption\" Mountain",
-      "startsAt": "2026-12-03T00:30:00.000Z",
-      "note": "Music \"Manipulation and Corruption\" Mountain @musicmountain.official $10 730pm DOORS 8pm - Ariel Bold 9pm - catchem @catch3m 10pm - Farrah Hanna 11pm - hazzard @hazzard.yes",
-      "price": "$10",
-      "sourceUrl": "https://www.hartbarnyc.com/shows",
-      "venueId": "hartbar",
-      "dataSource": "live"
-    },
-    {
-      "id": "hartbar-2026-12-12-ok-cuddle-ultra-deluxe-atrophy-wife-suroor-19-30",
-      "title": "Ok cuddle, ultra deluxe, atrophy wife, Suroor",
-      "startsAt": "2026-12-12T00:30:00.000Z",
-      "note": "Ok cuddle, ultra deluxe, atrophy wife, Suroor $15 7:30pm - doors 8 - 8:30 - atrophy wife 8:45 - 9:15 - Suroor 9:30 - 10 - ultra deluxe 10:15 - 10:45 - ok, cuddle",
-      "price": "$15",
-      "sourceUrl": "https://www.hartbarnyc.com/shows",
-      "venueId": "hartbar",
-      "dataSource": "live"
-    },
-    {
-      "id": "hartbar-2026-11-30-private-organization-tape-release-party-18-30",
-      "title": "Private Organization Tape Release Party",
-      "startsAt": "2026-11-30T23:30:00.000Z",
-      "note": "Private Organization Tape Release Party<br>@tiedierecordings<br>$10<br>6:30 DOORS<br><br>7pm Kaiwei w/ Dino Kim on drums @yippeekaiwe<br>7:50 Tie Die @tiedierecordings<br>8:30 Catatonic Leisure Alone @yippeekaiwei<br>9:20 Private Organization @theprivateorganization<p></p>",
-      "price": "$10",
-      "sourceUrl": "https://www.hartbarnyc.com/shows",
-      "venueId": "hartbar",
-      "dataSource": "live"
-    },
-    {
-      "id": "hartbar-2026-12-13-warm-leatherette-22-0",
-      "title": "Warm Leatherette",
-      "startsAt": "2026-12-13T03:00:00.000Z",
-      "note": "My Darx, its the roll call for Warm Leatherette! 10-3AM in the upstairs cabin bar area! Fcukers next to Egyptian Lover. Lebanon Hanover folded into Tiga. No requests until you've worked up a sweat and brought us a tequila shot as a trade. Darkwave dance, synth, 80's, 90’s, and every nocturnal frequency your body was built for. Sounds by: Ivy Oh @ivyohwowwee Supes Bass @supesbase Dial Jess @dialjess",
-      "price": "Check source",
-      "sourceUrl": "https://www.hartbarnyc.com/shows",
-      "venueId": "hartbar",
-      "dataSource": "live"
-    },
-    {
-      "id": "hartbar-2026-12-27-all-night-thing-22-0",
-      "title": "All Night Thing",
-      "startsAt": "2026-12-27T03:00:00.000Z",
-      "note": "All Night Thing @allnightthing 10-3AM in the upstairs cabin bar area! Sounds by: Reggie Bender @puremisogyny Quiet Smith @quiet_smith Batman @djbatman2120",
-      "price": "Check source",
-      "sourceUrl": "https://www.hartbarnyc.com/shows",
-      "venueId": "hartbar",
-      "dataSource": "live"
-    },
-    {
-      "id": "hartbar-2027-01-02-resonance-nyd-oscil-uttaraa-alter-22-0",
-      "title": "Resonance NYD: Oscil / Uttaraa / Alter",
-      "startsAt": "2027-01-02T03:00:00.000Z",
-      "note": "<h1><span style=\"font-weight: normal;\">Resonance NYD: Oscil / Uttaraa / Alter</span></h1><br>Join Brooklyn collective Resonance for an intimate journey in sound to start your new year. Resident artists Oscil, Uttaraa, and Alter are spinning deep and hypnotic cuts, with selections to bring you to a higher plane.<span style=\"font-weight: normal;\"></span><br><br><span style=\"font-weight: normal;\">Sounds by:</span><ul><li><b>Oscil </b>(<a href=\"https://www.instagram.com/os.cil/\" target=\"_blank\"><u>@os.cil</u></a>, <a href=\"https://soundcloud.com/oscilnet/sets/oscil-mixed?si=88ddebdaf4214de3ab468dc2891d02cb&utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing\" target=\"_blank\"><u>mixes</u></a>, <a href=\"https://ra.co/dj/oscil\" target=\"_blank\"><u>events</u></a>)</li><li><b>Uttaraa</b> (<a href=\"http://instagram.com/uttaraag\" target=\"_blank\"><u>@uttaraag</u></a>, <a href=\"https://soundcloud.com/uttaraag\" target=\"_blank\"><u>mixes</u></a>)</li><li><b>Alter</b> (<a href=\"http://instagram.com/walterpferguson\" target=\"_blank\"><u>@walterpferguson</u></a>, <a href=\"https://open.spotify.com/artist/60fgNUKnGJmSVZ7sWUBNCN\" target=\"_blank\"><u>music</u></a>)</li></ul><br><a href=\"http://ra.co/events/2547654\" target=\"_blank\"><u>TICKETS</u></a>",
+      "id": "hartbar-2026-12-20-back-2-basics-with-mickie-xl-22-0",
+      "title": "Back-2-Basics with Mickie XL",
+      "startsAt": "2026-12-20T03:00:00.000Z",
+      "note": "Back-2-Basics with Mickie XL @vxpx.info 10-3AM in the upstairs cabin bar area!",
       "price": "Check source",
       "sourceUrl": "https://www.hartbarnyc.com/shows",
       "venueId": "hartbar",
@@ -1012,20 +1112,50 @@
       "dataSource": "live"
     },
     {
-      "id": "hartbar-2026-12-12-bradman-22-0",
-      "title": "Bradman",
-      "startsAt": "2026-12-12T03:00:00.000Z",
-      "note": "BRADMAN spinning 10-3AM in the Upstairs Cabin Bar Area!",
+      "id": "hartbar-2027-02-28-ethical-drift-22-0",
+      "title": "Ethical Drift",
+      "startsAt": "2027-02-28T03:00:00.000Z",
+      "note": "Ethical Drift spinning 10-3AM in the upstairs cabin bar area!!",
       "price": "Check source",
       "sourceUrl": "https://www.hartbarnyc.com/shows",
       "venueId": "hartbar",
       "dataSource": "live"
     },
     {
-      "id": "hartbar-2027-01-30-sparni-s-25-bday-show-19-30",
-      "title": "Sparni's 25 bday show",
-      "startsAt": "2027-01-30T00:30:00.000Z",
-      "note": "Sparni's 25 bday show $15 Doors at 7:30PM 8 pm- Calyx! 9 pm- AZ the Alpha 10 pm- Golder 11 pm- Sama the God",
+      "id": "hartbar-2026-12-28-dgtl-dust-live-at-hart-bar-19-30",
+      "title": "DGTL DUST Live at Hart Bar",
+      "startsAt": "2026-12-28T00:30:00.000Z",
+      "note": "DGTL DUST Live at Hart Bar $15 Doors at 7:30PM 8pm: K. Seku 9:10pm: Onlychild & Marco Jimenez 10:20: DGTL DUST 11pm: closing DJ *short talks on the labor movement from Union leaders and City councilors between sets!*",
+      "price": "$15",
+      "sourceUrl": "https://www.hartbarnyc.com/shows",
+      "venueId": "hartbar",
+      "dataSource": "live"
+    },
+    {
+      "id": "hartbar-2027-01-10-n-girl-order-presents-n-year-same-angst-post-nye-nu-metal-resolution-par-23-30",
+      "title": "Nü Girl Order Presents: Nü Year, Same Angst: Post-NYE Nu-Metal Resolution Party",
+      "startsAt": "2027-01-10T04:30:00.000Z",
+      "note": "Nü Girl Order Presents: Nü Year, Same Angst: Post-NYE Nu-Metal Resolution Party @thenugirlorder $5 cover (free after 2:30 AM) Doors at Midnight DJ Nü Dez – All-night Nu-Metal DJ set",
+      "price": "$5",
+      "sourceUrl": "https://www.hartbarnyc.com/shows",
+      "venueId": "hartbar",
+      "dataSource": "live"
+    },
+    {
+      "id": "hartbar-2027-03-13-mud-whale-with-carter-brady-elephant-jake-and-memory-gardens-19-30",
+      "title": "Mud Whale with Carter Brady, Elephant Jake, and Memory Gardens",
+      "startsAt": "2027-03-13T00:30:00.000Z",
+      "note": "Mud Whale with Carter Brady, Elephant Jake, and Memory Gardens<br>$10<br>Doors at 7:30PM<br><br>8:00pm Elephant Jake @<a href=\"https://www.instagram.com/elephantjakeband\"><u>elephantjakeband</u></a><br>8:50pm Memory Gardens @<a href=\"https://www.instagram.com/memorygardensband/\"><u>memorygardensband</u></a><br>9:30pm Mud Whale @<a href=\"https://www.instagram.com/mudwhale\"><u>mudwhale</u></a><br> 10:10pm Carter Brady @<a href=\"https://www.instagram.com/carterbradymusicofficial/\"><u>carterbradymusicofficial</u></a>",
+      "price": "$10",
+      "sourceUrl": "https://www.hartbarnyc.com/shows",
+      "venueId": "hartbar",
+      "dataSource": "live"
+    },
+    {
+      "id": "hartbar-2026-12-12-ok-cuddle-ultra-deluxe-atrophy-wife-suroor-19-30",
+      "title": "Ok cuddle, ultra deluxe, atrophy wife, Suroor",
+      "startsAt": "2026-12-12T00:30:00.000Z",
+      "note": "Ok cuddle, ultra deluxe, atrophy wife, Suroor $15 7:30pm - doors 8 - 8:30 - atrophy wife @atrophywifenyc 8:45 - 9:15 - Suroor @suroor.901 9:30 - 10 - ultra deluxe @ultradeluxe_ 10:15 - 10:45 - ok, cuddle @okcuddle666",
       "price": "$15",
       "sourceUrl": "https://www.hartbarnyc.com/shows",
       "venueId": "hartbar",
@@ -1042,96 +1172,6 @@
       "dataSource": "live"
     },
     {
-      "id": "hartbar-2026-12-10-frances-de-vargas-19-30",
-      "title": "Frances De Vargas",
-      "startsAt": "2026-12-10T00:30:00.000Z",
-      "note": "Frances De Vargas $10 7:30 doors 8:00 God's Country 9:00 Connor Clayton Melvin 10:00 Frances De Vargas",
-      "price": "$10",
-      "sourceUrl": "https://www.hartbarnyc.com/shows",
-      "venueId": "hartbar",
-      "dataSource": "live"
-    },
-    {
-      "id": "hartbar-2026-12-28-dgtl-dust-live-at-hart-bar-19-30",
-      "title": "DGTL DUST Live at Hart Bar",
-      "startsAt": "2026-12-28T00:30:00.000Z",
-      "note": "DGTL DUST Live at Hart Bar $15 Doors at 7:30PM 8pm: K. Seku 9:10pm: Onlychild & Marco Jimenez 10:20: DGTL DUST 11pm: closing DJ *short talks on the labor movement from Union leaders and City councilors between sets!*",
-      "price": "$15",
-      "sourceUrl": "https://www.hartbarnyc.com/shows",
-      "venueId": "hartbar",
-      "dataSource": "live"
-    },
-    {
-      "id": "hartbar-2027-01-27-nyc-femmerock-fest-18-30",
-      "title": "NYC FEMMEROCK FEST",
-      "startsAt": "2027-01-27T23:30:00.000Z",
-      "note": "NYC FEMMEROCK FEST<br>$10 advance; $15 day of show<br><br><u><a href=\"https://www.eventim.us/event/Room-De-DarkGIRL-TWIN-BOY-TWINPIPFREAKSleeps-In-Denim/708525\" target=\"_blank\"><u>TICKETS</u></a></u><br><br><br>7pm Room De Dark (instagram.com/roomdedark)<br>8pm GIRL TWIN BOY TWIN (instagram.com/girltwinboytwin)<br>9pm PIPFREAK (instagram.com/pipfreaktheband)<br>10pm Sleeps In Denim (instagram.com/sleepsindenim)",
-      "price": "$10",
-      "sourceUrl": "https://www.hartbarnyc.com/shows",
-      "venueId": "hartbar",
-      "dataSource": "live"
-    },
-    {
-      "id": "hartbar-2026-12-13-kim-dro-montreal-qc-tonsil-hockey-lizrd-women-look-at-the-bones-18-30",
-      "title": "Kim & Dro (Montreal, QC) + Tonsil Hockey + Lizrd Women + Look At The Bones",
-      "startsAt": "2026-12-13T23:30:00.000Z",
-      "note": "Kim & Dro (Montreal, QC) + Tonsil Hockey + Lizrd Women + Look At The Bones $15 Doors at 6:30PM 7:00 - Look at the Bones 7:45 - Lizrd Women 8:30 - Kim & Dro 9:15 - Tonsil Hockey",
-      "price": "$15",
-      "sourceUrl": "https://www.hartbarnyc.com/shows",
-      "venueId": "hartbar",
-      "dataSource": "live"
-    },
-    {
-      "id": "hartbar-2026-12-06-dot-dash-presents-19-30",
-      "title": "Dot Dash Presents",
-      "startsAt": "2026-12-06T00:30:00.000Z",
-      "note": "Dot Dash Presents $15 7:30 DOORS 8:30 - NATRON BOYS 9:15 - PUKE PISSTOLS (Boston) 10:15 - TOBER LIONS",
-      "price": "$15",
-      "sourceUrl": "https://www.hartbarnyc.com/shows",
-      "venueId": "hartbar",
-      "dataSource": "live"
-    },
-    {
-      "id": "hartbar-2026-12-10-tealeaf-presents-retrosex-cussing-hannah-g-tbd-18-30",
-      "title": "TEALEAF PRESENTS: RETROSEX / Cussing / Hannah G / TBD",
-      "startsAt": "2026-12-10T23:30:00.000Z",
-      "note": "TEALEAF PRESENTS: RETROSEX / Cussing / Hannah G / TBD<br>$15 advance / $20 day of show<br>630pm DOORS<br><br>7pm - Hannah G<br>8pm - TBD<br>9pm - Cussing<br>10pm - RETROSEX<br><br><u><a href=\"https://www.eventbrite.com/e/2002080489639?aff=oddtdtcreator\" target=\"_blank\"><u>https://www.eventbrite.com/e/2002080489639?aff=oddtdtcreator</u></a></u>",
-      "price": "$15",
-      "sourceUrl": "https://www.hartbarnyc.com/shows",
-      "venueId": "hartbar",
-      "dataSource": "live"
-    },
-    {
-      "id": "hartbar-2026-11-30-tappedtv-presents-a-fasc1nating-rap-show-19-30",
-      "title": "TappedTV presents: A Fasc1nating Rap Show",
-      "startsAt": "2026-11-30T00:30:00.000Z",
-      "note": "TappedTV presents: A Fasc1nating Rap Show<br>10 dollars at the door<br>730pm DOORS<br><br>8pm - Echodris<a href=\"https://soundcloud.com/dor1s\" target=\"_blank\"><u><u>@dor1s</u></u></a><br>8:45pm - Cruzin <a href=\"https://www.instagram.com/stillcruzinstill\" target=\"_blank\"><u><u>@stillcruzinstill</u></u></a> <br>9:30pm - ASF <a href=\"https://www.instagram.com/asftype/\" target=\"_blank\"><u><u>@asftype</u></u></a><br>10:15pm - Merkeba<br>11pm - DORIS <a href=\"https://www.instagram.com/frankdorrey/?hl=en\" target=\"_blank\"><u><u>@frankdorrey</u></u></a> <br><u><br></u><br><u><a href=\"https://posh.vip/e/tappedtv-presents-a-fasc1nating-rap-show\" target=\"_blank\"><u>https://posh.vip/e/tappedtv-presents-a-fasc1nating-rap-show</u></a></u>",
-      "price": "Check source",
-      "sourceUrl": "https://www.hartbarnyc.com/shows",
-      "venueId": "hartbar",
-      "dataSource": "live"
-    },
-    {
-      "id": "hartbar-2027-03-19-bushwick-blastoff-18-30",
-      "title": "BUSHWICK BLASTOFF!",
-      "startsAt": "2027-03-19T22:30:00.000Z",
-      "note": "BUSHWICK BLASTOFF!<br>$10 advance; $15 day of show<br>Doors at 6:30PM<br><br>7pm Michel Noir (instagram.com/michelnoirr)<br>8pm Misc (instagram.com/miscbandnyc)<br>9pm John Carey and The Big Juicy (instagram.com/jcandthebigjuicy)<br>10pm Black Boa (instagram.com/officialblackboa)<br><br><u><a href=\"https://www.eventim.us/event/Michel-NoirMiscJohn-Carey-and-The-Big-JuicyBlack-Boa/712389\" target=\"_blank\"><u>https://www.eventim.us/event/Michel-NoirMiscJohn-Carey-and-The-Big-JuicyBlack-Boa/712389</u></a></u>",
-      "price": "$10",
-      "sourceUrl": "https://www.hartbarnyc.com/shows",
-      "venueId": "hartbar",
-      "dataSource": "live"
-    },
-    {
-      "id": "hartbar-2026-12-03-tealeaf-presents-jae-dani-first-flight-gabrielle-friends-tbd-18-30",
-      "title": "TEALEAF PRESENTS: Jae Dani / First Flight / Gabrielle & Friends / TBD",
-      "startsAt": "2026-12-03T23:30:00.000Z",
-      "note": "TEALEAF PRESENTS: Jae Dani / First Flight / Gabrielle &amp; Friends / TBD<br>$15 advance / $20 day of show<br>630pm DOORS<br><br>7pm - Gabrielle &amp; Friends<br>8pm - First Flight<br>9pm - TBD<br>10pm - Jae Dani<br><br><u><a href=\"https://www.eventbrite.com/e/jae-dani-first-flight-gabrielle-friends-tbd-tickets-2002080328156?aff=oddtdtcreator\" target=\"_blank\"><u>https://www.eventbrite.com/e/jae-dani-first-flight-gabrielle-friends-tbd-tickets-2002080328156?aff=oddtdtcreator</u></a></u>",
-      "price": "$15",
-      "sourceUrl": "https://www.hartbarnyc.com/shows",
-      "venueId": "hartbar",
-      "dataSource": "live"
-    },
-    {
       "id": "hartbar-2027-03-13-bushwick-blast-18-30",
       "title": "BUSHWICK BLAST!!!",
       "startsAt": "2027-03-13T23:30:00.000Z",
@@ -1142,20 +1182,80 @@
       "dataSource": "live"
     },
     {
-      "id": "hartbar-2027-02-26-bushwick-blowup-18-30",
-      "title": "BUSHWICK BLOWUP!!!",
-      "startsAt": "2027-02-26T23:30:00.000Z",
-      "note": "BUSHWICK BLOWUP!!!<br>$10 advance; $15 day of show<br><br>7pm Mo Yung (<a href=\"http://instagram.com/moyungband\" target=\"_blank\"><u>instagram.com/moyungband</u></a>)<br>8pm tvbody (<a href=\"http://instagram.com/tvbodyofficial\" target=\"_blank\"><u>instagram.com/tvbodyofficial</u></a>)<br>9pm Meeker (<a href=\"http://instagram.com/meekernyc\" target=\"_blank\"><u>instagram.com/meekernyc</u></a>)<br>10pm DANGER DIARIES (<a href=\"http://instagram.com/thedangerdiaries\" target=\"_blank\"><u>instagram.com/<wbr />thedangerdiaries</u></a>)<br><br><br><u><a href=\"https://www.eventim.us/event/Mo-YungLatherMeekerDANGER-DIARIES/709652\" target=\"_blank\"><u>https://www.eventim.us/event/Mo-YungLatherMeekerDANGER-DIARIES/709652</u></a></u>",
+      "id": "hartbar-2026-12-12-bradman-22-0",
+      "title": "Bradman",
+      "startsAt": "2026-12-12T03:00:00.000Z",
+      "note": "BRADMAN spinning 10-3AM in the Upstairs Cabin Bar Area!",
+      "price": "Check source",
+      "sourceUrl": "https://www.hartbarnyc.com/shows",
+      "venueId": "hartbar",
+      "dataSource": "live"
+    },
+    {
+      "id": "hartbar-2026-12-27-all-night-thing-22-0",
+      "title": "All Night Thing",
+      "startsAt": "2026-12-27T03:00:00.000Z",
+      "note": "All Night Thing @allnightthing 10-3AM in the upstairs cabin bar area! Sounds by: Reggie Bender @puremisogyny Quiet Smith @quiet_smith Batman @djbatman2120",
+      "price": "Check source",
+      "sourceUrl": "https://www.hartbarnyc.com/shows",
+      "venueId": "hartbar",
+      "dataSource": "live"
+    },
+    {
+      "id": "hartbar-2027-02-12-broken-heart-night-at-hart-bar-headlining-bomb-valley-19-30",
+      "title": "Broken Heart Night at Hart bar headlining Bomb Valley",
+      "startsAt": "2027-02-12T00:30:00.000Z",
+      "note": "Broken Heart Night at Hart bar headlining Bomb Valley<br>$12<br>7:30 Doors<br><br>7:45 Jo Mercado @<a href=\"https://www.instagram.com/jomercadomusic\" target=\"_blank\"><u><u>jomercadomusic</u></u></a><br>8:20 sistah @<a href=\"https://www.instagram.com/sistahpunk\" target=\"_blank\"><u><u>sistahpunk</u></u></a><br>8:55 Already Late<br>9:40 chaos pixie @<a href=\"https://www.instagram.com/chaospixienyc\" target=\"_blank\"><u><u>chaospixienyc</u></u></a><br>10:25 Bomb Valley @<a href=\"https://www.instagram.com/bombvalley\" target=\"_blank\"><u><u>bombvalley</u></u></a>",
+      "price": "$12",
+      "sourceUrl": "https://www.hartbarnyc.com/shows",
+      "venueId": "hartbar",
+      "dataSource": "live"
+    },
+    {
+      "id": "hartbar-2026-12-04-tealeaf-presents-soul-soap-dylan-taganas-the-suitepaler-two-coopers-hot--18-30",
+      "title": "TEALEAF PRESENTS: Soul Soap / Dylan Taganas & The Suitepaler / Two Coopers / Hot Mart",
+      "startsAt": "2026-12-04T23:30:00.000Z",
+      "note": "TEALEAF PRESENTS: Soul Soap / Dylan Taganas & The Suitepaler / Two Coopers / Hot Mart $15 advance / $20 day of show 630pm DOORS 7pm - Dylan Taganas & The Suitepaler 8pm - Two Coopers 9pm - Hot Mart 10pm - Soul Soap",
+      "price": "$15",
+      "sourceUrl": "https://www.hartbarnyc.com/shows",
+      "venueId": "hartbar",
+      "dataSource": "live"
+    },
+    {
+      "id": "hartbar-2027-03-05-cmd-jazmine-abbie-from-mars-vivid-fond-and-membra-19-30",
+      "title": "CMD+Jazmine, Abbie from Mars, Vivid Fond, and Membra",
+      "startsAt": "2027-03-05T00:30:00.000Z",
+      "note": "CMD+Jazmine, Abbie from Mars, Vivid Fond, and Membra $10-15 Notaflof 8pm - Vivid Fond 9pm - Abbie From Mars 10pm - Membra 11pm - CMD+Jazmine",
       "price": "$10",
       "sourceUrl": "https://www.hartbarnyc.com/shows",
       "venueId": "hartbar",
       "dataSource": "live"
     },
     {
-      "id": "hartbar-2027-01-22-bushwick-blast-18-0",
-      "title": "BUSHWICK BLAST!",
-      "startsAt": "2027-01-22T23:00:00.000Z",
-      "note": "BUSHWICK BLAST!<br>$10 advance; $15 day of show<br><br>7pm Sweeper (instagram.com/wearesweeper)<br>8pm Mark (instagram.com/markbandnyc)<br>9pm Envoi (instagram.com/envoi.nyc)<br>10pm Henjo (instagram.com/_henjo)<br><br><u><a href=\"https://www.eventim.us/event/SweeperMarkEnvoiHenjo-Hart-Baer-Friday-January-22/709276\" target=\"_blank\"><u>https://www.eventim.us/event/SweeperMarkEnvoiHenjo-Hart-Baer-Friday-January-22/709276</u></a></u>",
+      "id": "hartbar-2026-11-30-private-organization-tape-release-party-18-30",
+      "title": "Private Organization Tape Release Party",
+      "startsAt": "2026-11-30T23:30:00.000Z",
+      "note": "Private Organization Tape Release Party<br>@tiedierecordings<br>$10<br>6:30 DOORS<br><br>7pm Kaiwei w/ Dino Kim on drums @yippeekaiwe<br>7:50 Tie Die @tiedierecordings<br>8:30 Catatonic Leisure Alone @yippeekaiwei<br>9:20 Private Organization @theprivateorganization<p></p>",
+      "price": "$10",
+      "sourceUrl": "https://www.hartbarnyc.com/shows",
+      "venueId": "hartbar",
+      "dataSource": "live"
+    },
+    {
+      "id": "hartbar-2026-12-18-revolver-night-19-30",
+      "title": "Revolver night",
+      "startsAt": "2026-12-18T00:30:00.000Z",
+      "note": "Revolver night<br>$10<br>Doors at 7:30PM<br><br>8 PM- the Gelf @<a href=\"https://www.instagram.com/the_gelf?jplx=dmIxcjhwenRwNzIx&amp;utm_source=qr\" target=\"_blank\"><u>the_<wbr />gelf</u></a><br>8:45- the shams @<a href=\"https://www.instagram.com/theshams_boyband?evlk=MWFmZWc0bGppZGo2Nw==\" target=\"_blank\"><u>theshams_boyband</u></a><br>9:30- Sgt peppers phony nightclub band @<a href=\"https://www.instagram.com/sgtpeppersphonynightclubband?dmpr=eG5jOWliOGo1czk0\" target=\"_blank\"><u>sgtpeppersphonynightclubband</u></a><br>10:15- the yellow submarines",
+      "price": "$10",
+      "sourceUrl": "https://www.hartbarnyc.com/shows",
+      "venueId": "hartbar",
+      "dataSource": "live"
+    },
+    {
+      "id": "hartbar-2026-12-10-frances-de-vargas-19-30",
+      "title": "Frances De Vargas",
+      "startsAt": "2026-12-10T00:30:00.000Z",
+      "note": "Frances De Vargas $10 7:30 doors 8:00 God's Country @nycisgodscountry 9:00 Connor Clayton Melvin @connorclaytonmelvin 10:00 Frances De Vargas @soulmanure_",
       "price": "$10",
       "sourceUrl": "https://www.hartbarnyc.com/shows",
       "venueId": "hartbar",
@@ -1172,6 +1272,16 @@
       "dataSource": "live"
     },
     {
+      "id": "hartbar-2026-12-07-punk-rock-and-all-that-jazz-18-30",
+      "title": "Punk rock and all that jazz",
+      "startsAt": "2026-12-07T23:30:00.000Z",
+      "note": "Punk rock and all that jazz $15 Doors at 6:30PM Divacup @divacupband Burn Babylon @burnbabylonband Green City Trees @green_city_trees End Time Bookies",
+      "price": "$15",
+      "sourceUrl": "https://www.hartbarnyc.com/shows",
+      "venueId": "hartbar",
+      "dataSource": "live"
+    },
+    {
       "id": "hartbar-2026-12-20-blisters-show-w-highliter-rabies-grumpers-23-30",
       "title": "Blisters Show w/ Highliter Rabies & Grumpers",
       "startsAt": "2026-12-20T04:30:00.000Z",
@@ -1182,20 +1292,10 @@
       "dataSource": "live"
     },
     {
-      "id": "hartbar-2026-12-05-slayer-global-s-1-year-anniversary-23-30",
-      "title": "Slayer Global’s 1 Year Anniversary",
-      "startsAt": "2026-12-05T04:30:00.000Z",
-      "note": "Slayer Global’s 1 Year Anniversary <br>$20<br><br>12- 1 BIG PUPPY<br>1-2 ILUVDOMRICH<br>2-3:30 CARATASTROPHE B2B JHARIAH<br><br><u><a href=\"https://posh.vip/e/slayer-global-1-year-anniversary\" target=\"_blank\"><u>https://posh.vip/e/slayer-global-1-year-anniversary</u></a></u>",
-      "price": "$20",
-      "sourceUrl": "https://www.hartbarnyc.com/shows",
-      "venueId": "hartbar",
-      "dataSource": "live"
-    },
-    {
-      "id": "hartbar-2026-12-21-heaviness-fell-the-guppies-muzak-la-prairie-princess-19-0",
-      "title": "Heaviness Fell, The Guppies, Muzak (LA), Prairie Princess",
-      "startsAt": "2026-12-21T00:00:00.000Z",
-      "note": "Heaviness Fell, The Guppies, Muzak (LA), Prairie Princess $10 7:00pm Doors 8:00pm - Heaviness Fell 8:45pm - The Guppies 9:30pm - Muzak (LA) 10:15pm - Prairie Princess",
+      "id": "hartbar-2026-12-07-yiwy-19-30",
+      "title": "yiwy",
+      "startsAt": "2026-12-07T00:30:00.000Z",
+      "note": "yiwy<br>$10<br><br>gosh debut show from members of <a href=\"https://www.instagram.com/weathergirlband?stkn=N294OGttMzR5d3Vs\" target=\"_blank\">@weathergirlband</a><br>kablamo <a href=\"https://www.instagram.com/kablamo.ny?stkn=MTY5cXBwZWk5MDdobQ==\" target=\"_blank\"><u><u>@kablamo.ny</u></u></a><br>yiwy <a href=\"https://www.instagram.com/yiwymusic?stkn=OXE1N3doNXl2djJm&utm_source=qr\" target=\"_blank\"><u><u>@yiwymusic</u></u></a>",
       "price": "$10",
       "sourceUrl": "https://www.hartbarnyc.com/shows",
       "venueId": "hartbar",
@@ -1212,20 +1312,70 @@
       "dataSource": "live"
     },
     {
-      "id": "hartbar-2027-02-28-ethical-drift-22-0",
-      "title": "Ethical Drift",
-      "startsAt": "2027-02-28T03:00:00.000Z",
-      "note": "Ethical Drift spinning 10-3AM in the upstairs cabin bar area!!",
-      "price": "Check source",
+      "id": "hartbar-2027-01-30-sparni-s-25-bday-show-19-30",
+      "title": "Sparni's 25 bday show",
+      "startsAt": "2027-01-30T00:30:00.000Z",
+      "note": "Sparni's 25 bday show $15 Doors at 7:30PM 8 pm- Calyx! 9 pm- AZ the Alpha 10 pm- Golder 11 pm- Sama the God",
+      "price": "$15",
       "sourceUrl": "https://www.hartbarnyc.com/shows",
       "venueId": "hartbar",
       "dataSource": "live"
     },
     {
-      "id": "hartbar-2027-01-14-bushwick-rawks-19-0",
-      "title": "BUSHWICK RAWKS!!!",
-      "startsAt": "2027-01-14T00:00:00.000Z",
-      "note": "BUSHWICK RAWKS!!!<br>$10 advance; $15 day of show<br><br>7pm No David @nodavidband<br>8pm Deadbirds @deadbirdsbandnyc<br>9pm Stare Directly Into the Sun @staredirectlyintothesun<br>10pm Misguider @misguiderband<br><br><u><a href=\"https://www.eventim.us/event/No-DavidDeadbirdsStare-Directly-Into-the-SunMisguider/707815\" target=\"_blank\"><u>https://www.eventim.us/event/No-DavidDeadbirdsStare-Directly-Into-the-SunMisguider/707815</u></a></u>",
+      "id": "hartbar-2027-01-30-a-punk-island-benefit-hands-first-marimacha-part-time-trauma-bad-diploma-18-30",
+      "title": "A Punk Island Benefit: Hands First / Marimacha / Part Time Trauma / Bad Diplomat",
+      "startsAt": "2027-01-30T23:30:00.000Z",
+      "note": "A Punk Island Benefit: Hands First / Marimacha / Part Time Trauma / Bad Diplomat<br>@collective.scream <br>$15-20 Suggested Donation<br>6:30 doors open<br><br>7:00-7:35 Bad Diplomat <a href=\"https://www.instagram.com/baddiplomatband\" target=\"_blank\"><u><u>@baddiplomatband</u></u></a> <br>7:55-8:30 Part Time Trauma <a href=\"https://www.instagram.com/parttimetrauma/?hl=en\" target=\"_blank\"><u><u>@parttimetrauma</u></u></a> <br>8:50-9:25 Marimacha <a href=\"https://www.instagram.com/marimachaband/\" target=\"_blank\"><u><u>@marimachaband</u></u></a><br>9:45-10:20 Hands First <a href=\"https://www.instagram.com/handsfirstband/?hl=en\" target=\"_blank\"><u><u>@handsfirstband</u></u></a>",
+      "price": "$15",
+      "sourceUrl": "https://www.hartbarnyc.com/shows",
+      "venueId": "hartbar",
+      "dataSource": "live"
+    },
+    {
+      "id": "hartbar-2027-01-24-meating-of-the-minds-a-gathering-of-nyc-punks-and-metalheads-19-30",
+      "title": "Meating of the Minds: A gathering of NYC punks and metalheads",
+      "startsAt": "2027-01-24T00:30:00.000Z",
+      "note": "Meating of the Minds: A gathering of NYC punks and metalheads<br>$10<br><br>8pm--Sift @<a href=\"https://www.instagram.com/sift.band/\" target=\"_blank\">sift.band</a><br>9pm-Trash Romantics<br>10pm-Train Traffic<br>11pm-Shirthole",
+      "price": "$10",
+      "sourceUrl": "https://www.hartbarnyc.com/shows",
+      "venueId": "hartbar",
+      "dataSource": "live"
+    },
+    {
+      "id": "hartbar-2027-03-19-bushwick-blastoff-18-30",
+      "title": "BUSHWICK BLASTOFF!",
+      "startsAt": "2027-03-19T22:30:00.000Z",
+      "note": "BUSHWICK BLASTOFF!<br>$10 advance; $15 day of show<br>Doors at 6:30PM<br><br>7pm Michel Noir (instagram.com/michelnoirr)<br>8pm Misc (instagram.com/miscbandnyc)<br>9pm John Carey and The Big Juicy (instagram.com/jcandthebigjuicy)<br>10pm Black Boa (instagram.com/officialblackboa)<br><br><u><a href=\"https://www.eventim.us/event/Michel-NoirMiscJohn-Carey-and-The-Big-JuicyBlack-Boa/712389\" target=\"_blank\"><u>https://www.eventim.us/event/Michel-NoirMiscJohn-Carey-and-The-Big-JuicyBlack-Boa/712389</u></a></u>",
+      "price": "$10",
+      "sourceUrl": "https://www.hartbarnyc.com/shows",
+      "venueId": "hartbar",
+      "dataSource": "live"
+    },
+    {
+      "id": "hartbar-2027-01-22-bushwick-blast-18-0",
+      "title": "BUSHWICK BLAST!",
+      "startsAt": "2027-01-22T23:00:00.000Z",
+      "note": "BUSHWICK BLAST!<br>$10 advance; $15 day of show<br><br>7pm Sweeper (instagram.com/wearesweeper)<br>8pm Mark (instagram.com/markbandnyc)<br>9pm Envoi (instagram.com/envoi.nyc)<br>10pm Henjo (instagram.com/_henjo)<br><br><u><a href=\"https://www.eventim.us/event/SweeperMarkEnvoiHenjo-Hart-Baer-Friday-January-22/709276\" target=\"_blank\"><u>https://www.eventim.us/event/SweeperMarkEnvoiHenjo-Hart-Baer-Friday-January-22/709276</u></a></u>",
+      "price": "$10",
+      "sourceUrl": "https://www.hartbarnyc.com/shows",
+      "venueId": "hartbar",
+      "dataSource": "live"
+    },
+    {
+      "id": "hartbar-2027-02-26-bushwick-blowup-18-30",
+      "title": "BUSHWICK BLOWUP!!!",
+      "startsAt": "2027-02-26T23:30:00.000Z",
+      "note": "BUSHWICK BLOWUP!!!<br>$10 advance; $15 day of show<br><br>7pm Mo Yung (<a href=\"http://instagram.com/moyungband\" target=\"_blank\"><u>instagram.com/moyungband</u></a>)<br>8pm tvbody (<a href=\"http://instagram.com/tvbodyofficial\" target=\"_blank\"><u>instagram.com/tvbodyofficial</u></a>)<br>9pm Meeker (<a href=\"http://instagram.com/meekernyc\" target=\"_blank\"><u>instagram.com/meekernyc</u></a>)<br>10pm DANGER DIARIES (<a href=\"http://instagram.com/thedangerdiaries\" target=\"_blank\"><u>instagram.com/<wbr />thedangerdiaries</u></a>)<br><br><br><u><a href=\"https://www.eventim.us/event/Mo-YungLatherMeekerDANGER-DIARIES/709652\" target=\"_blank\"><u>https://www.eventim.us/event/Mo-YungLatherMeekerDANGER-DIARIES/709652</u></a></u>",
+      "price": "$10",
+      "sourceUrl": "https://www.hartbarnyc.com/shows",
+      "venueId": "hartbar",
+      "dataSource": "live"
+    },
+    {
+      "id": "hartbar-2026-12-16-live-underground-19-0",
+      "title": "Live Underground",
+      "startsAt": "2026-12-16T00:00:00.000Z",
+      "note": "Live Underground $10 Doors at 7PM 8pm save for later 9pm sky chick 10pm sea gloss 11pm tba",
       "price": "$10",
       "sourceUrl": "https://www.hartbarnyc.com/shows",
       "venueId": "hartbar",
@@ -1235,48 +1385,38 @@
       "id": "hartbar-2027-01-15-with-friends-indie-folk-night-early-am-dj-sets-19-30",
       "title": "With Friends (indie folk night & early am dj sets)",
       "startsAt": "2027-01-15T00:30:00.000Z",
-      "note": "With Friends (indie folk night &amp; early am dj sets)<br>$10<br>7:30 Doors<br><br>8:00 Elbi Lewes<br>9:00 Elena Schlax @<a href=\"https://www.instagram.com/elena_schlax/?utm_source=ig_web_button_share_sheet\" target=\"_blank\"><u><u>elena_schlax</u></u></a><br>10:00 Izzy Imamura @<a href=\"https://www.instagram.com/izzyimamura/?utm_source=ig_web_button_share_sheet\" target=\"_blank\"><u><u>izzyimamura</u></u></a><br>11:00 Max Bartos<br>DJ Sets To Follow!",
+      "note": "With Friends (indie folk night &amp; early am dj sets)<br>$10<br>7:30 Doors<br><br>8:00 Elbi Lewes<br>9:00 Elena Schlax @<a href=\"https://www.instagram.com/elena_schlax/?utm_source=ig_web_button_share_sheet\" target=\"_blank\"><u><u>elena_schlax</u></u></a><br>10:00 Izzy Imamura @<a href=\"https://www.instagram.com/izzyimamura/?utm_source=ig_web_button_share_sheet\" target=\"_blank\"><u><u>izzyimamura</u></u></a><br>11:00 Max Bartos<br>DJ Sets To Follow!<br><br><a href=\"https://link.dice.fm/W79776c6e658\" target=\"_blank\">https://link.dice.fm/<wbr />W79776c6e658</a>",
       "price": "$10",
       "sourceUrl": "https://www.hartbarnyc.com/shows",
       "venueId": "hartbar",
       "dataSource": "live"
     },
     {
-      "id": "hartbar-2027-01-08-tealeaf-presents-dulcit-lying-season-nj-plight-manichor-18-30",
-      "title": "TEALEAF PRESENTS: DULCIT / Lying Season (NJ) / Plight / Manichor",
-      "startsAt": "2027-01-08T23:30:00.000Z",
-      "note": "TEALEAF PRESENTS: DULCIT / Lying Season (NJ) / Plight / Manichor<br>$15 advance / $20 day of show<br>630pm - DOORS<br><br>7pm - Manichor<br>8pm - Lying Season<br>9pm - Plight<br>10pm - DULCIT<br><br><u><a href=\"https://www.eventbrite.com/e/dulcit-lying-season-plight-manichor-tickets-2005094175655?utm_experiment=test_share_listing&amp;aff=ebdsshios\" target=\"_blank\">https://www.eventbrite.com/e/dulcit-lying-season-plight-manichor-tickets-2005094175655?utm_experiment=test_share_listing&amp;aff=ebdsshios</a></u>",
-      "price": "$15",
-      "sourceUrl": "https://www.hartbarnyc.com/shows",
-      "venueId": "hartbar",
-      "dataSource": "live"
-    },
-    {
-      "id": "hartbar-2026-12-07-yiwy-19-30",
-      "title": "yiwy",
-      "startsAt": "2026-12-07T00:30:00.000Z",
-      "note": "yiwy<br>$10<br><br>gosh debut show from members of <a href=\"https://www.instagram.com/weathergirlband?stkn=N294OGttMzR5d3Vs\" target=\"_blank\">@weathergirlband</a><br>kablamo <a href=\"https://www.instagram.com/kablamo.ny?stkn=MTY5cXBwZWk5MDdobQ==\" target=\"_blank\"><u><u>@kablamo.ny</u></u></a><br>yiwy <a href=\"https://www.instagram.com/yiwymusic?stkn=OXE1N3doNXl2djJm&utm_source=qr\" target=\"_blank\"><u><u>@yiwymusic</u></u></a>",
-      "price": "$10",
-      "sourceUrl": "https://www.hartbarnyc.com/shows",
-      "venueId": "hartbar",
-      "dataSource": "live"
-    },
-    {
-      "id": "hartbar-2026-12-18-revolver-night-19-30",
-      "title": "Revolver night",
-      "startsAt": "2026-12-18T00:30:00.000Z",
-      "note": "Revolver night $10 Doors at 7:30PM 8 PM- the Gelf 8:45- the shams 9:30- Sgt peppers phony nightclub band 10:15- the yellow submarines",
-      "price": "$10",
-      "sourceUrl": "https://www.hartbarnyc.com/shows",
-      "venueId": "hartbar",
-      "dataSource": "live"
-    },
-    {
-      "id": "hartbar-2026-12-05-hot-wax-22-0",
-      "title": "Hot Wax",
-      "startsAt": "2026-12-05T03:00:00.000Z",
-      "note": "Hart Bar is heating up with a night of hot wax &amp; dance tracks. Shake off your winter blues with Lo, Pacha DJ, diedforthisand SELEKTRA.<br>10-3AM in the upstairs cabin bar area!<br><br>Sounds by:<br><br><br>pacha dj: @p.4cha<br>diedforthis: <a>@diedforthis</a><br>lo: @lauren.nip<br>selektra: @s3lektra",
+      "id": "hartbar-2027-01-02-resonance-nyd-oscil-uttaraa-alter-22-0",
+      "title": "Resonance NYD: Oscil / Uttaraa / Alter",
+      "startsAt": "2027-01-02T03:00:00.000Z",
+      "note": "<h1><span>Resonance NYD: </span></h1><h1><span>Oscil / Uttaraa / Alter</span></h1><br>Join Brooklyn collective Resonance for an intimate journey in sound to start your new year. Resident artists Oscil, Uttaraa, and Alter are spinning deep and hypnotic cuts, with selections to bring you to a higher plane.<span></span><br><br><span>Sounds by:</span><ul><li><b>Oscil </b>(<a href=\"https://www.instagram.com/os.cil/\" target=\"_blank\"><u>@os.cil</u></a>, <a href=\"https://soundcloud.com/oscilnet/sets/oscil-mixed?si=88ddebdaf4214de3ab468dc2891d02cb&utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing\" target=\"_blank\"><u>mixes</u></a>, <a href=\"https://ra.co/dj/oscil\" target=\"_blank\"><u>events</u></a>)</li><li><b>Uttaraa</b> (<a href=\"http://instagram.com/uttaraag\" target=\"_blank\"><u>@uttaraag</u></a>, <a href=\"https://soundcloud.com/uttaraag\" target=\"_blank\"><u>mixes</u></a>)</li><li><b>Alter</b> (<a href=\"http://instagram.com/walterpferguson\" target=\"_blank\"><u>@walterpferguson</u></a>, <a href=\"https://open.spotify.com/artist/60fgNUKnGJmSVZ7sWUBNCN\" target=\"_blank\"><u>music</u></a>)</li></ul><br><a href=\"http://ra.co/events/2547654\" target=\"_blank\"><u>TICKETS</u></a>",
       "price": "Check source",
+      "sourceUrl": "https://www.hartbarnyc.com/shows",
+      "venueId": "hartbar",
+      "dataSource": "live"
+    },
+    {
+      "id": "hartbar-2026-12-02-sean-dekel-x-early-worm-x-gavon-mitchell-19-30",
+      "title": "Sean Dekel X Early Worm X Gavon Mitchell",
+      "startsAt": "2026-12-02T00:30:00.000Z",
+      "note": "Sean Dekel X Early Worm X Gavon Mitchell <br>$10<br>730pm DOORS<br><br>Alice Carolyn Mason @<a href=\"https://www.instagram.com/alicecarolynmason?dlrf=OGJhazBhN2w5aW1i\" target=\"_blank\"><u>alicecarolynmason</u></a><br>Gavon Mitchell (band) @<a href=\"https://www.instagram.com/gavonmitchell?mdxt=MWJ2aGE5dXNlYm1tcg==\" target=\"_blank\"><u>gavonmitchell</u></a><br>Sean Dekel (band) @<a href=\"https://www.instagram.com/sean.dekel?dlrf=MTh6d283NmZkNG5ybg%3D%3D&amp;utm_source=qr\" target=\"_blank\"><u>sean.dekel</u></a><br>Liam Hastings @<a href=\"https://www.instagram.com/blipthefifth?obrf=MTE2ZTBjeXFmem4wOA==\" target=\"_blank\"><u>blipthefifth</u></a>",
+      "price": "$10",
+      "sourceUrl": "https://www.hartbarnyc.com/shows",
+      "venueId": "hartbar",
+      "dataSource": "live"
+    },
+    {
+      "id": "hartbar-2026-12-05-slayer-global-s-1-year-anniversary-23-30",
+      "title": "Slayer Global’s 1 Year Anniversary",
+      "startsAt": "2026-12-05T04:30:00.000Z",
+      "note": "Slayer Global’s 1 Year Anniversary <br>$20<br><br>12- 1 BIG PUPPY<br>1-2 ILUVDOMRICH<br>2-3:30 CARATASTROPHE B2B JHARIAH<br><br><u><a href=\"https://posh.vip/e/slayer-global-1-year-anniversary\" target=\"_blank\"><u>https://posh.vip/e/slayer-global-1-year-anniversary</u></a></u>",
+      "price": "$20",
       "sourceUrl": "https://www.hartbarnyc.com/shows",
       "venueId": "hartbar",
       "dataSource": "live"
@@ -1292,10 +1432,70 @@
       "dataSource": "live"
     },
     {
-      "id": "hartbar-2026-12-08-punk-rock-and-all-that-jazz-19-30",
-      "title": "Punk rock and all that jazz",
-      "startsAt": "2026-12-08T00:30:00.000Z",
-      "note": "Punk rock and all that jazz $15 8:00pm Divacup 9:00 burn Babylon 10:00 green city trees",
+      "id": "hartbar-2027-01-16-nyc-femmerock-fest-18-30",
+      "title": "NYC FEMMEROCK FEST!",
+      "startsAt": "2027-01-16T23:30:00.000Z",
+      "note": "NYC FEMMEROCK FEST!<br>$10 advance; $15 day of show<br><br>7pm Ritz (instagram.com/itsritzmusic)<br>8pm stems (instagram.com/stemstheband)<br>9pm Selfish (instagram.com/selfish_the_band)<br>10pm BLESSER (instagram.com/blesserband)<br><br><u><a href=\"https://www.eventim.us/event/NYC-FEMMEROCK-FEST-RitzstemsSelfishBLESSER/709045\" target=\"_blank\"><u>https://www.eventim.us/event/NYC-FEMMEROCK-FEST-RitzstemsSelfishBLESSER/709045</u></a></u>",
+      "price": "$10",
+      "sourceUrl": "https://www.hartbarnyc.com/shows",
+      "venueId": "hartbar",
+      "dataSource": "live"
+    },
+    {
+      "id": "hartbar-2027-02-24-bushwick-blowout-18-30",
+      "title": "BUSHWICK BLOWOUT!!!",
+      "startsAt": "2027-02-24T23:30:00.000Z",
+      "note": "BUSHWICK BLOWOUT!!!<br>$10 advance; $15 day of show<br>Doors at 6:30PM<br><br>7pm An Ugly Death (<a href=\"http://instagram.com/an.ugly.death\" target=\"_blank\">instagram.com/an.ugly.death</a>)<br>8pm Austin &amp; The Bamboozlers (<a href=\"http://instagram.com/livewronglivelong\" target=\"_blank\">instagram.com/<wbr />livewronglivelong</a>)<br>9pm Pizza Guy (<a href=\"http://instagram.com/pizzaguymusic\" target=\"_blank\">instagram.com/pizzaguymusic</a>)<br>10pm Paraglode (<a href=\"http://instagram.com/paraglodemusic\" target=\"_blank\">instagram.com/paraglodemusic</a>)<br><br>ADVANCE TICKETS: <a href=\"https://www.eventim.us/event/An-Ugly-DeathAustin-and-The-BamboozlersPizza-GuyParaglode/708073\" target=\"_blank\">https://www.eventim.us/event/<wbr />An-Ugly-DeathAustin-and-The-<wbr />BamboozlersPizza-GuyParaglode/<wbr />708073</a>",
+      "price": "$10",
+      "sourceUrl": "https://www.hartbarnyc.com/shows",
+      "venueId": "hartbar",
+      "dataSource": "live"
+    },
+    {
+      "id": "hartbar-2026-12-06-dot-dash-presents-19-30",
+      "title": "Dot Dash Presents",
+      "startsAt": "2026-12-06T00:30:00.000Z",
+      "note": "Dot Dash Presents $15 7:30 DOORS 8:30 - NATRON BOYS 9:15 - PUKE PISSTOLS (Boston) 10:15 - TOBER LIONS",
+      "price": "$15",
+      "sourceUrl": "https://www.hartbarnyc.com/shows",
+      "venueId": "hartbar",
+      "dataSource": "live"
+    },
+    {
+      "id": "hartbar-2026-12-09-archangel-of-the-wasteland-19-30",
+      "title": "Archangel of the Wasteland",
+      "startsAt": "2026-12-09T00:30:00.000Z",
+      "note": "Archangel of the Wasteland<br>$15<br>7:30 doors<br><br>Wild Lawn <br>Tulliz<br>Highlighter Rabies<br>Archangel of the wasteland @<a href=\"https://www.instagram.com/archangel_ofthewasteland/\" target=\"_blank\"><u><u>archangel_ofthewasteland</u></u></a><a href=\"https://www.instagram.com/archangel_ofthewasteland/\" target=\"_blank\"><u><br></u></a>",
+      "price": "$15",
+      "sourceUrl": "https://www.hartbarnyc.com/shows",
+      "venueId": "hartbar",
+      "dataSource": "live"
+    },
+    {
+      "id": "hartbar-2027-02-20-bushwick-bonanza-18-0",
+      "title": "BUSHWICK BONANZA!!!",
+      "startsAt": "2027-02-20T23:00:00.000Z",
+      "note": "BUSHWICK BONANZA!!!<br>$10 advnce; $15 day of show<br><br>7pm Loose Match @<a href=\"http://instagram.com/loosematchband\" target=\"_blank\"><u>loosematchband</u></a><br>8pm Povverchords @<a href=\"http://instagram.com/povverchords\" target=\"_blank\"><u>povverchords</u></a><br>9pm Meadows @<a href=\"http://instagram.com/meadows.ny\" target=\"_blank\"><u>meadows.ny</u></a><br>10pm Decoy 44 @<a href=\"http://instagram.com/decoy44band\" target=\"_blank\"><u>decoy44band</u></a><br><br><u><a href=\"https://www.eventim.us/event/Loose-MatchPovverchordsMeadowsDecoy-44/709273\" target=\"_blank\"><u>https://www.eventim.us/event/Loose-MatchPovverchordsMeadowsDecoy-44/709273</u></a></u>",
+      "price": "$10",
+      "sourceUrl": "https://www.hartbarnyc.com/shows",
+      "venueId": "hartbar",
+      "dataSource": "live"
+    },
+    {
+      "id": "hartbar-2026-12-13-warm-leatherette-22-0",
+      "title": "Warm Leatherette",
+      "startsAt": "2026-12-13T03:00:00.000Z",
+      "note": "My Darx, its the roll call for Warm Leatherette! 10-3AM in the upstairs cabin bar area! Fcukers next to Egyptian Lover. Lebanon Hanover folded into Tiga. No requests until you've worked up a sweat and brought us a tequila shot as a trade. Darkwave dance, synth, 80's, 90’s, and every nocturnal frequency your body was built for. Sounds by: Ivy Oh @ivyohwowwee Supes Bass @supesbase Dial Jess @dialjess",
+      "price": "Check source",
+      "sourceUrl": "https://www.hartbarnyc.com/shows",
+      "venueId": "hartbar",
+      "dataSource": "live"
+    },
+    {
+      "id": "hartbar-2026-12-13-kim-dro-montreal-qc-tonsil-hockey-lizrd-women-look-at-the-bones-18-30",
+      "title": "Kim & Dro (Montreal, QC) + Tonsil Hockey + Lizrd Women + Look At The Bones",
+      "startsAt": "2026-12-13T23:30:00.000Z",
+      "note": "Kim & Dro (Montreal, QC) + Tonsil Hockey + Lizrd Women + Look At The Bones $15 Doors at 6:30PM 7:00 - Look at the Bones 7:45 - Lizrd Women 8:30 - Kim & Dro 9:15 - Tonsil Hockey",
       "price": "$15",
       "sourceUrl": "https://www.hartbarnyc.com/shows",
       "venueId": "hartbar",
@@ -1312,11 +1512,81 @@
       "dataSource": "live"
     },
     {
-      "id": "hartbar-2026-12-04-tealeaf-presents-soul-soap-dylan-taganas-the-suitepaler-two-coopers-hot--18-30",
-      "title": "TEALEAF PRESENTS: Soul Soap / Dylan Taganas & The Suitepaler / Two Coopers / Hot Mart",
-      "startsAt": "2026-12-04T23:30:00.000Z",
-      "note": "TEALEAF PRESENTS: Soul Soap / Dylan Taganas & The Suitepaler / Two Coopers / Hot Mart $15 advance / $20 day of show 630pm DOORS 7pm - Dylan Taganas & The Suitepaler 8pm - Two Coopers 9pm - Hot Mart 10pm - Soul Soap",
+      "id": "hartbar-2026-12-03-tealeaf-presents-jae-dani-first-flight-gabrielle-friends-tbd-18-30",
+      "title": "TEALEAF PRESENTS: Jae Dani / First Flight / Gabrielle & Friends / TBD",
+      "startsAt": "2026-12-03T23:30:00.000Z",
+      "note": "TEALEAF PRESENTS: Jae Dani / First Flight / Gabrielle &amp; Friends / TBD<br>$15 advance / $20 day of show<br>630pm DOORS<br><br>7pm - Gabrielle &amp; Friends<br>8pm - First Flight<br>9pm - TBD<br>10pm - Jae Dani<br><br><u><a href=\"https://www.eventbrite.com/e/jae-dani-first-flight-gabrielle-friends-tbd-tickets-2002080328156?aff=oddtdtcreator\" target=\"_blank\"><u>https://www.eventbrite.com/e/jae-dani-first-flight-gabrielle-friends-tbd-tickets-2002080328156?aff=oddtdtcreator</u></a></u>",
       "price": "$15",
+      "sourceUrl": "https://www.hartbarnyc.com/shows",
+      "venueId": "hartbar",
+      "dataSource": "live"
+    },
+    {
+      "id": "hartbar-2027-03-24-bushwick-bang-18-30",
+      "title": "BUSHWICK BANG!!!",
+      "startsAt": "2027-03-24T22:30:00.000Z",
+      "note": "BUSHWICK BANG!!!<br>$10 advance; $15 day of show<br><br>7pm Water For Thieves (<a href=\"http://instagram.com/waterforthieves\" target=\"_blank\">instagram.com/waterforthieves</a><wbr />)<br>8pm Ulitsa Vostok (<a href=\"http://instagram.com/ulitsavostok\" target=\"_blank\">instagram.com/ulitsavostok</a>)<br>9pm Cairoskill (<a href=\"http://instagram.com/cairoskill\" target=\"_blank\">instagram.com/cairoskill</a>)<br>10pm The Gay Ramones (<a href=\"http://instagram.com/thegayramones\" target=\"_blank\">instagram.com/thegayramones</a>)<br><br>ADVANCE TICKETS: <a href=\"https://www.eventim.us/event/Water-For-ThievesUlitsa-VostokCairoskillsThe-Gay-Ramones/710423\" target=\"_blank\">https://www.eventim.us/event/<wbr />Water-For-ThievesUlitsa-<wbr />VostokCairoskillsThe-Gay-<wbr />Ramones/710423</a><br><u><br></u>",
+      "price": "$10",
+      "sourceUrl": "https://www.hartbarnyc.com/shows",
+      "venueId": "hartbar",
+      "dataSource": "live"
+    },
+    {
+      "id": "hartbar-2027-01-27-nyc-femmerock-fest-18-30",
+      "title": "NYC FEMMEROCK FEST",
+      "startsAt": "2027-01-27T23:30:00.000Z",
+      "note": "NYC FEMMEROCK FEST<br>$10 advance; $15 day of show<br><br><u><a href=\"https://www.eventim.us/event/Room-De-DarkGIRL-TWIN-BOY-TWINPIPFREAKSleeps-In-Denim/708525\" target=\"_blank\"><u>TICKETS</u></a></u><br><br><br>7pm Room De Dark (instagram.com/roomdedark)<br>8pm GIRL TWIN BOY TWIN (instagram.com/girltwinboytwin)<br>9pm PIPFREAK (instagram.com/pipfreaktheband)<br>10pm Sleeps In Denim (instagram.com/sleepsindenim)",
+      "price": "$10",
+      "sourceUrl": "https://www.hartbarnyc.com/shows",
+      "venueId": "hartbar",
+      "dataSource": "live"
+    },
+    {
+      "id": "hartbar-2026-12-03-music-manipulation-and-corruption-mountain-19-30",
+      "title": "Music \"Manipulation and Corruption\" Mountain",
+      "startsAt": "2026-12-03T00:30:00.000Z",
+      "note": "Music \"Manipulation and Corruption\" Mountain @musicmountain.official $10 730pm DOORS 8pm - Ariel Bold 9pm - catchem @catch3m 10pm - Farrah Hanna 11pm - hazzard @hazzard.yes",
+      "price": "$10",
+      "sourceUrl": "https://www.hartbarnyc.com/shows",
+      "venueId": "hartbar",
+      "dataSource": "live"
+    },
+    {
+      "id": "hartbar-2027-01-08-tealeaf-presents-dulcit-lying-season-nj-plight-manichor-18-30",
+      "title": "TEALEAF PRESENTS: DULCIT / Lying Season (NJ) / Plight / Manichor",
+      "startsAt": "2027-01-08T23:30:00.000Z",
+      "note": "TEALEAF PRESENTS: DULCIT / Lying Season (NJ) / Plight / Manichor<br>$15 advance / $20 day of show<br>630pm - DOORS<br><br>7pm - Manichor<br>8pm - Lying Season<br>9pm - Plight<br>10pm - DULCIT<br><br><u><a href=\"https://www.eventbrite.com/e/dulcit-lying-season-plight-manichor-tickets-2005094175655?utm_experiment=test_share_listing&amp;aff=ebdsshios\" target=\"_blank\">https://www.eventbrite.com/e/dulcit-lying-season-plight-manichor-tickets-2005094175655?utm_experiment=test_share_listing&amp;aff=ebdsshios</a></u>",
+      "price": "$15",
+      "sourceUrl": "https://www.hartbarnyc.com/shows",
+      "venueId": "hartbar",
+      "dataSource": "live"
+    },
+    {
+      "id": "hartbar-2026-12-21-heaviness-fell-the-guppies-muzak-la-prairie-princess-19-0",
+      "title": "Heaviness Fell, The Guppies, Muzak (LA), Prairie Princess",
+      "startsAt": "2026-12-21T00:00:00.000Z",
+      "note": "Heaviness Fell, The Guppies, Muzak (LA), Prairie Princess $10 7:00pm Doors 8:00pm - Heaviness Fell 8:45pm - The Guppies 9:30pm - Muzak (LA) 10:15pm - Prairie Princess",
+      "price": "$10",
+      "sourceUrl": "https://www.hartbarnyc.com/shows",
+      "venueId": "hartbar",
+      "dataSource": "live"
+    },
+    {
+      "id": "hartbar-2027-01-14-bushwick-rawks-19-0",
+      "title": "BUSHWICK RAWKS!!!",
+      "startsAt": "2027-01-14T00:00:00.000Z",
+      "note": "BUSHWICK RAWKS!!!<br>$10 advance; $15 day of show<br><br>7pm No David @nodavidband<br>8pm Deadbirds @deadbirdsbandnyc<br>9pm Stare Directly Into the Sun @staredirectlyintothesun<br>10pm Misguider @misguiderband<br><br><u><a href=\"https://www.eventim.us/event/No-DavidDeadbirdsStare-Directly-Into-the-SunMisguider/707815\" target=\"_blank\"><u>https://www.eventim.us/event/No-DavidDeadbirdsStare-Directly-Into-the-SunMisguider/707815</u></a></u>",
+      "price": "$10",
+      "sourceUrl": "https://www.hartbarnyc.com/shows",
+      "venueId": "hartbar",
+      "dataSource": "live"
+    },
+    {
+      "id": "hartbar-2026-12-05-hot-wax-22-0",
+      "title": "Hot Wax",
+      "startsAt": "2026-12-05T03:00:00.000Z",
+      "note": "Hart Bar is heating up with a night of hot wax &amp; dance tracks. Shake off your winter blues with Lo, Pacha DJ, diedforthisand SELEKTRA.<br>10-3AM in the upstairs cabin bar area!<br><br>Sounds by:<br><br><br>pacha dj: @p.4cha<br>diedforthis: <a>@diedforthis</a><br>lo: @lauren.nip<br>selektra: @s3lektra",
+      "price": "Check source",
       "sourceUrl": "https://www.hartbarnyc.com/shows",
       "venueId": "hartbar",
       "dataSource": "live"
@@ -1356,7 +1626,7 @@
       "title": "Home & Abroad",
       "startsAt": "2026-12-05T04:00:00.000Z",
       "note": "afrobeats, latin, afro_caribbean",
-      "price": "USD 10.00",
+      "price": "USD 14.12",
       "sourceUrl": "https://link.dice.fm/I881b58075cf",
       "venueId": "sultanroom",
       "dataSource": "live"
@@ -1376,7 +1646,7 @@
       "title": "Psychic Reader Presents: Indonesian Vinyl Night ft. Psychic Reader & Disconesia",
       "startsAt": "2026-12-06T04:00:00.000Z",
       "note": "funk, disco",
-      "price": "USD 17.62",
+      "price": "USD 22.56",
       "sourceUrl": "https://link.dice.fm/A72d8d681641",
       "venueId": "sultanroom",
       "dataSource": "live"
@@ -1482,6 +1752,16 @@
       "dataSource": "live"
     },
     {
+      "id": "sultanroom-2026-12-19-e-v-e-presents-pop-2-a-charli-xcx-anniversary-party-celebrating-9-years--23-0",
+      "title": "E.V.E. presents POP 2: a Charli xcx Anniversary Party, celebrating 9 years of the iconic EP.",
+      "startsAt": "2026-12-19T04:00:00.000Z",
+      "note": "hyperpop, pop",
+      "price": "USD 17.62",
+      "sourceUrl": "https://link.dice.fm/o22419d2830a",
+      "venueId": "sultanroom",
+      "dataSource": "live"
+    },
+    {
       "id": "sultanroom-2026-12-20-lpr-presents-mondo-cozmo-19-0",
       "title": "LPR Presents: Mondo Cozmo",
       "startsAt": "2026-12-20T00:00:00.000Z",
@@ -1548,16 +1828,6 @@
       "note": "indiepop",
       "price": "USD 31.68",
       "sourceUrl": "https://link.dice.fm/mcce577b2aa0",
-      "venueId": "sultanroom",
-      "dataSource": "live"
-    },
-    {
-      "id": "sultanroom-2027-02-21-kendall-street-company-lovers-tour-2027-19-0",
-      "title": "Kendall Street Company Lovers Tour 2027",
-      "startsAt": "2027-02-21T00:00:00.000Z",
-      "note": "rock",
-      "price": "USD 25.65",
-      "sourceUrl": "https://link.dice.fm/Da912693e718",
       "venueId": "sultanroom",
       "dataSource": "live"
     },
